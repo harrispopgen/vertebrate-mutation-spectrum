@@ -1,0 +1,561 @@
+species	adult_mass_g	adult_mass_g_src	adult_mass_fishbase_g	female_maturity_d	female_maturity_d_src	male_maturity_d	male_maturity_d_src	gestation_incubation_d	gestation_incubation_d_src	clutch_size	clutch_size_src	clutches_per_y	clutches_per_y_src	offspring_mass_g	offspring_mass_g_src	annual_fecundity	offspring_rel_mass	longevity_y	longevity_src	bmr_w	bmr_mass_g	generation_length_d	generation_length_src
+Abramis brama	3305.5	AnAge	2133.51611328125	2007.0	AnAge	1825.0	AnAge			119855.91349616421	FishBase							23.0	AnAge build 15				
+Acipenser ruthenus	8800.0	AnAge	2512.34423828125	2129.0	AnAge	1460.0	AnAge			39242.83374069717	FishBase							46.1	AnAge build 15				
+Acridotheres tristis	113.5	Amniote		363.468	Amniote			17.5	Amniote	4.5	Amniote	3.0	Amniote	7.1	Amniote	13.5	0.06255506607929515	6.083333333	Amniote LHD (Myhrvold 2015)			1074.264705882353	Bird et al. 2020
+Actinemys marmorata	282.0	AnAge						80.0	Amniote	4.0	Amniote	1.0	Amniote	8.26	Amniote	4.0	0.02929078014184397	27.3	Amniote LHD (Myhrvold 2015)				
+Actinemys pallida																							
+Aegotheles albertisi	37.1	Amniote																					
+Agelaius tricolor	56.5	AnAge		365.0	AnAge	730.0	AnAge	11.0	AnAge	3.0	AnAge	2.0	AnAge	3.05	AnAge	6.0	0.05398230088495575	13.25	Amniote LHD (Myhrvold 2015)				
+Alburnus alburnus			35.92318344116211	913.125	FishBase	913.125	FishBase			6297.698344238397	FishBase							7.0	FishBase POPCHAR (tmax)				
+Alligator mississippiensis	150000.0	AnAge		4380.0	AnAge	4380.0	AnAge	65.0	Amniote	39.7	Amniote	1.0	Amniote	50.0	Amniote	39.7	0.0003333333333333333			0.1539	1079.0		
+Alosa sapidissima	3025.0	AnAge	1134.6783447265625	1678.0	AnAge	1569.0	AnAge			215488.6370096595	FishBase							13.0	AnAge build 15				
+Amazona ochrocephala	430.0	AnAge						29.0	Amniote	3.0	Amniote			19.3	Amniote		0.04488372093023256	56.0	Amniote LHD (Myhrvold 2015)				
+Amblyopsis spelaea			1.9184361696243286																				
+Amblyraja radiata	2337.5	AnAge	3062.896728515625	4015.0	AnAge	1460.0	AnAge			31.0	AnAge												
+Amia calva	5362.5	AnAge	2757.865478515625	1551.0	AnAge	1460.0	AnAge			38863.86496477158	FishBase							30.0	AnAge build 15				
+Ammodytes marinus			17.438072204589844	912.0	AnAge	912.0	AnAge			9301.162633521313	FishBase							10.0	AnAge build 15				
+Ammospiza caudacuta	16.5	AnAge		365.0	AnAge	365.0	AnAge	11.0	AnAge	4.0	AnAge			1.63	AnAge		0.09878787878787879	10.0	AnAge build 15			869.642857142857	Bird et al. 2020
+Ammospiza maritima	20.0	AnAge		365.0	AnAge	365.0	AnAge	12.0	AnAge	4.0	AnAge	2.0	AnAge			8.0		9.0	AnAge build 15			1074.264705882353	Bird et al. 2020
+Ammospiza nelsoni	15.2	AnAge		365.0	AnAge	365.0	AnAge											7.1	AnAge build 15			1014.5833333333333	Bird et al. 2020
+Anabas testudineus			88.82796478271484							12786.255276663296	FishBase							8.0	AnAge build 15				
+Anaecypris hispanica			1.622806429862976	365.25	FishBase	365.25	FishBase											3.0	FishBase				
+Anarhynchus nivosus																							
+Anas acuta	721.0	AnAge		240.0	AnAge	240.0	AnAge	22.0	AnAge	7.5	AnAge	1.0	AnAge	26.0	AnAge	7.5	0.036061026352288486	27.417	Amniote LHD (Myhrvold 2015)			1141.4062500000002	Bird et al. 2020
+Anas platyrhynchos	1048.1	AnAge		365.0	AnAge	365.0	AnAge	26.0	AnAge	9.0	AnAge	1.0	AnAge	32.8	AnAge	9.0	0.031294723785898294			4.068	1020.0	890.8536585365852	Bird et al. 2020
+Anniella stebbinsi																							
+Anolis sagrei	4.05	Amniote		365.25	Amniote	365.25	Amniote	49.0	Amniote	1.5	Amniote	20.0	Amniote	0.09	Amniote	30.0	0.022222222222222223	8.0	Amniote LHD (Myhrvold 2015)				
+Anser anser	3308.5	AnAge		1095.0	AnAge	1095.0	AnAge	27.5	Amniote	5.0	Amniote	1.0	Amniote	88.5	Amniote	5.0	0.026749282152032643	31.0	Amniote LHD (Myhrvold 2015)			2318.5434782608695	Bird et al. 2020
+Anser brachyrhynchus	2645.0	AnAge		1095.0	AnAge	1095.0	AnAge	28.0	Amniote	4.65	Amniote	1.0	Amniote	89.0	Amniote	4.65	0.03364839319470699	40.91666667	Amniote LHD (Myhrvold 2015)			2652.868421052632	Bird et al. 2020
+Anser fabalis	3348.0	AnAge		1095.0	AnAge	1095.0	AnAge	28.0	AnAge	4.0	AnAge	1.0	Amniote	89.0	Amniote	4.0	0.026583034647550775	25.6	Amniote LHD (Myhrvold 2015)			2191.5	Bird et al. 2020
+Antrozous pallidus	20.8	AnAge		365.0	AnAge	365.0	AnAge	62.0	AnAge	2.0	AnAge			3.1	AnAge		0.14903846153846154	14.8	Amniote LHD (Myhrvold 2015)	0.104	22.0	1524.057	COMBINE reported
+Aotus nancymaae	791.03	Amniote								1.02	Amniote							11.39166667	Amniote LHD (Myhrvold 2015)				
+Aphelocoma californica	88.7	AnAge		545.0	AnAge	365.0	AnAge	18.0	AnAge	4.0	AnAge	1.0	AnAge	5.4	AnAge	4.0	0.0608793686583991	16.3	Amniote LHD (Myhrvold 2015)			1095.75	Bird et al. 2020
+Aphelocoma coerulescens	78.7	AnAge		365.0	AnAge	365.0	AnAge	17.0	AnAge	4.0	AnAge	1.0	AnAge	4.2	AnAge	4.0	0.053367217280813214	16.3	Amniote LHD (Myhrvold 2015)			2025.477272727273	Bird et al. 2020
+Aphelocoma insularis	114.0	AnAge		365.0	AnAge	365.0	AnAge	18.0	AnAge	4.0	AnAge	1.0	AnAge	4.2	Amniote	4.0	0.0368421052631579						
+Aphelocoma woodhouseii	82.75	Amniote		545.202	Amniote	365.0	Amniote	17.5	Amniote	4.0	Amniote	1.0	Amniote	5.4	Amniote	4.0	0.06525679758308157	16.3	Amniote LHD (Myhrvold 2015)				
+Apodemus sylvaticus	23.4	AnAge		71.0	AnAge	65.0	AnAge	23.0	AnAge	5.2	AnAge	3.8	AnAge	1.5	AnAge	19.759999999999998	0.06410256410256411	6.325	Amniote LHD (Myhrvold 2015)	0.264	23.8	626.648	COMBINE reported
+Apteryx mantelli	2631.0	Amniote		1461.0	Amniote	713.96	Amniote	79.0	Amniote	1.45	Amniote	1.5	Amniote	325.0	Amniote	2.175	0.12352717597871532	40.0	Amniote LHD (Myhrvold 2015)				
+Apus apus	37.6	AnAge		730.0	AnAge	730.0	AnAge	19.6	Amniote	2.3	Amniote	1.0	Amniote	2.9	Amniote	2.3	0.07712765957446809	21.08333333	Amniote LHD (Myhrvold 2015)	0.4372	44.9	2755.977272727273	Bird et al. 2020
+Aquarana catesbeiana																							
+Aquila chrysaetos	4800.0	AnAge		1460.0	AnAge	1460.0	AnAge	40.0	AnAge	2.0	AnAge	1.0	AnAge	110.6	AnAge	2.0	0.023041666666666665	48.0	Amniote LHD (Myhrvold 2015)	4.9929	3000.0	5519.333333333335	Bird et al. 2020
+Ara ararauna	1030.0	AnAge						25.0	Amniote	2.0	Amniote			32.8	Amniote		0.031844660194174756	43.0	Amniote LHD (Myhrvold 2015)				
+Archocentrus centrarchus			10.258511543273926																				
+Arctocephalus gazella	84500.0	AnAge		1278.0	AnAge	1278.0	AnAge	257.0	AnAge	1.0	AnAge	1.0	AnAge	6000.0	AnAge	1.0	0.07100591715976332	30.6	Amniote LHD (Myhrvold 2015)			3341.575	COMBINE reported
+Argentina silus			1439.2545166015625	2190.0	AnAge	2555.0	AnAge			10331.830973996148	FishBase							35.0	AnAge build 15				
+Arripis georgiana			355.4489440917969	1095.75	FishBase	1095.75	FishBase											7.0	FishBase				
+Artibeus intermedius																							
+Artibeus lituratus	65.0	AnAge		288.0	AnAge	365.0	AnAge	106.0	AnAge	1.0	AnAge	2.0	AnAge	10.5	AnAge	2.0	0.16153846153846155	19.21666667	Amniote LHD (Myhrvold 2015)	0.602	70.1		
+Arvicanthis niloticus	110.0	AnAge		45.0	AnAge	45.0	AnAge	22.0	AnAge	5.0	AnAge	3.5	AnAge	4.15	AnAge	17.5	0.03772727272727273	6.7	Amniote LHD (Myhrvold 2015)			751.795	COMBINE reported
+Arvicola amphibius	120.0	AnAge		51.0	AnAge	45.0	AnAge	21.0	AnAge	5.1	AnAge	3.2	AnAge	5.0	AnAge	16.32	0.041666666666666664	5.0	Amniote LHD (Myhrvold 2015)	0.613	94.7	656.087	COMBINE reported
+Aselliscus stoliczkanus	6.09	Amniote																					
+Aspidoscelis tigris	17.37	Amniote								3.0	Amniote	1.35	Amniote	0.74	Amniote	4.050000000000001	0.04260218767990789	7.8	Amniote LHD (Myhrvold 2015)				
+Astatotilapia calliptera			25.413637161254883																				
+Astur gentilis	1044.2	AnAge		365.0	AnAge	730.0	AnAge	33.0	AnAge	3.0	AnAge	1.0	AnAge			3.0		22.0	AnAge build 15				
+Athene noctua	169.0	AnAge		365.0	AnAge	365.0	AnAge	27.5	Amniote	4.0	Amniote	1.0	Amniote	11.5	Amniote	4.0	0.06804733727810651	15.58333333	Amniote LHD (Myhrvold 2015)			1043.5714285714287	Bird et al. 2020
+Aulonocara stuartgranti			6.843295097351074																				
+Aulostomus maculatus			953.0195922851562																				
+Aythya ferina	823.0	AnAge		365.0	AnAge	365.0	AnAge	27.0	Amniote	8.8	Amniote	1.0	Amniote	44.0	Amniote	8.8	0.053462940461725394	23.2	Amniote LHD (Myhrvold 2015)			936.5384615384614	Bird et al. 2020
+Aythya fuligula	701.5	AnAge		365.0	AnAge	365.0	AnAge	24.5	Amniote	9.6	Amniote	1.0	Amniote	34.1	Amniote	9.6	0.048610121168923735	45.25	Amniote LHD (Myhrvold 2015)			1259.4827586206895	Bird et al. 2020
+Aythya marila	928.5	AnAge		365.0	AnAge	365.0	AnAge	26.0	AnAge	9.0	AnAge	1.0	AnAge	46.3	AnAge	9.0	0.04986537425955843	22.1	Amniote LHD (Myhrvold 2015)			1404.8076923076922	Bird et al. 2020
+Balaenoptera acutorostrata	7500000.0	AnAge		2740.0	AnAge	2740.0	AnAge	312.0	AnAge	1.0	AnAge	1.0	AnAge	320000.0	AnAge	1.0	0.042666666666666665					8030.0	COMBINE reported
+Balaenoptera borealis	20000000.0	AnAge		3652.0	AnAge	3652.0	AnAge	345.0	AnAge	1.0	AnAge	0.5	AnAge	680000.0	AnAge	0.5	0.034	74.0	Amniote LHD (Myhrvold 2015)			8504.5	COMBINE reported
+Balaenoptera musculus	136000000.0	AnAge		1827.0	AnAge	1827.0	AnAge	350.0	AnAge	1.0	AnAge	0.4	AnAge	2000000.0	AnAge	0.4	0.014705882352941176	110.0	Amniote LHD (Myhrvold 2015)			11315.0	COMBINE reported
+Balaenoptera physalus	70000000.0	AnAge		2701.0	AnAge	2864.0	AnAge	342.0	AnAge	1.0	AnAge	0.4	AnAge	1800000.0	AnAge	0.4	0.025714285714285714					9490.0	COMBINE reported
+Balaenoptera ricei																							
+Barbatula barbatula			30.177175521850586	821.8125	FishBase	913.125	FishBase											7.0	AnAge build 15				
+Barbodes semifasciolatus			1.9479670524597168																				
+Barbus barbus			4249.515625	1734.9375	FishBase	1278.375	FishBase			7192.9062330357465	FishBase							15.0	FishBase				
+Betta splendens			0.7740572094917297															2.0	AnAge build 15				
+Blennius ocellaris			21.053531646728516	1095.75	FishBase	730.5	FishBase																
+Borostomias antarcticus			70.25991821289062																				
+Bos indicus																							
+Branta canadensis	3200.0	AnAge		730.0	AnAge	730.0	AnAge	26.0	AnAge	5.0	AnAge	1.0	AnAge	85.5	AnAge	5.0	0.02671875	42.0	Amniote LHD (Myhrvold 2015)			2390.727272727273	Bird et al. 2020
+Brosme brosme	16500.0	AnAge	4035.013916015625	3285.0	AnAge	3285.0	AnAge			2449489.742783178	FishBase												
+Bubo scandiacus	2042.5	AnAge		730.0	AnAge	730.0	AnAge	32.0	AnAge	6.0	AnAge	1.0	AnAge	45.0	AnAge	6.0	0.022031823745410038			4.2244	2026.0		
+Bucephala clangula	895.86	AnAge		730.0	AnAge	730.0	AnAge	30.0	AnAge	10.0	AnAge	1.0	AnAge	38.1	AnAge	10.0	0.042528966579599495	18.41666667	Amniote LHD (Myhrvold 2015)			1745.0833333333333	Bird et al. 2020
+Bufo bufo				1460.0	AnAge	1460.0	AnAge																
+Buteo buteo	1012.0	AnAge		730.0	AnAge	730.0	AnAge	35.0	Amniote	3.0	Amniote	1.0	Amniote	36.0	Amniote	3.0	0.03557312252964427	28.8	Amniote LHD (Myhrvold 2015)			3774.25	Bird et al. 2020
+Buteo regalis	1500.0	AnAge		730.0	AnAge	730.0	AnAge	32.0	AnAge	3.0	AnAge	1.0	AnAge	51.6	AnAge	3.0	0.0344					1826.25	Bird et al. 2020
+Butorides virescens	175.0	AnAge		730.0	AnAge	730.0	AnAge	20.0	AnAge	4.0	AnAge	1.0	AnAge	16.0	AnAge	4.0	0.09142857142857143						
+Caesio teres			312.08221435546875																				
+Callipepla californica	138.0	AnAge		274.0	AnAge	274.0	AnAge	22.0	AnAge	14.0	AnAge	1.0	AnAge	6.0	AnAge	14.0	0.043478260869565216	9.6	Amniote LHD (Myhrvold 2015)			493.5810810810811	Bird et al. 2020
+Callithrix jacchus	255.2	AnAge		477.0	AnAge	382.0	AnAge	144.0	AnAge	2.0	AnAge	2.0	AnAge	26.5	AnAge	4.0	0.10384012539184953	22.79166667	Amniote LHD (Myhrvold 2015)	0.848	190.0	2156.523	COMBINE reported
+Callospermophilus lateralis	157.6	AnAge		637.0	AnAge			30.0	AnAge	5.12	AnAge	0.94	AnAge	6.26	AnAge	4.8128	0.039720812182741115	10.4	AnAge build 15	0.967	249.6	1437.367	COMBINE reported
+Caloenas nicobarica	519.0	AnAge						17.0	AnAge	1.0	AnAge			27.8	Amniote		0.05356454720616571	20.5	AnAge build 15				
+Calonectris borealis	775.225	Amniote		3049.8375	Amniote			54.0	Amniote	1.0	Amniote	0.95049505	Amniote	67.5	Amniote	0.95049505	0.08707149537231126						
+Calypte anna	4.4	AnAge		365.0	AnAge	365.0	AnAge	16.0	AnAge	2.0	AnAge	2.0	AnAge	0.56	Amniote	4.0	0.1272727272727273	8.5	Amniote LHD (Myhrvold 2015)	0.1175	4.8		
+Camelus dromedarius	434000.0	AnAge		1095.0	AnAge	2191.0	AnAge	405.0	AnAge	1.0	AnAge	0.7	AnAge	37000.0	AnAge	0.7	0.08525345622119816			224.779	407000.0		
+Candoia aspera	384.0	AnAge																9.9	Amniote LHD (Myhrvold 2015)				
+Canis lupus	26625.0	AnAge		669.0	AnAge	669.0	AnAge	62.0	AnAge	6.0	AnAge	0.8	AnAge	450.0	AnAge	4.800000000000001	0.016901408450704224	29.5	Amniote LHD (Myhrvold 2015)			2883.257	COMBINE reported
+Capra hircus	61000.0	AnAge		406.0	AnAge	685.0	AnAge	155.0	AnAge	1.5	AnAge	1.0	AnAge	2250.0	AnAge	1.5	0.036885245901639344	20.8	Amniote LHD (Myhrvold 2015)				
+Caprimulgus europaeus	67.0	AnAge		365.0	AnAge	365.0	AnAge	17.5	Amniote	2.0	Amniote	2.0	Amniote	6.0	Amniote	4.0	0.08955223880597014	11.91666667	Amniote LHD (Myhrvold 2015)			1217.5	Bird et al. 2020
+Carassius gibelio			459.2236328125	1187.0625	FishBase	1187.0625	FishBase			72357.93897185876	FishBase							10.0	FishBase				
+Carcharodon carcharias	1870000.0	AnAge	905607.125	4383.0	FishBase	3285.0	AnAge			6.0	AnAge												
+Caretta caretta	156500.0	AnAge		3650.0	AnAge	3650.0	AnAge	60.0	AnAge	115.0	AnAge	1.285	Amniote	20.1	Amniote	147.77499999999998	0.00012843450479233228						
+Carpodacus erythrinus	24.0	AnAge		365.0	AnAge	365.0	AnAge	13.5	Amniote	4.9	Amniote	1.0	Amniote	2.335	Amniote	4.9	0.09729166666666667	9.0	Amniote LHD (Myhrvold 2015)	0.358	21.6		
+Castor canadensis	20250.0	AnAge		639.0	AnAge	639.0	AnAge	128.0	AnAge	3.5	AnAge	1.0	AnAge	430.0	AnAge	3.5	0.02123456790123457	23.4	Amniote LHD (Myhrvold 2015)			2657.6	COMBINE reported
+Cebidichthys violaceus			797.88525390625	2008.875	FishBase	2008.875	FishBase			28774.989139876317	FishBase												
+Centroberyx gerrardi			1100.388671875	3287.25	FishBase													71.0	FishBase				
+Cephalopholis sonnerati			858.0450439453125							146589.78276810428	FishBase												
+Cervus elaphus	200000.0	AnAge		852.0	AnAge	730.0	AnAge	245.0	AnAge	1.0	AnAge	0.9	AnAge	10100.0	AnAge	0.9	0.0505	31.5	Amniote LHD (Myhrvold 2015)	112.43	67000.0	5209.452	COMBINE reported
+Cetorhinus maximus	2200000.0	AnAge	9144372.0	4197.0	AnAge	2920.0	AnAge			1.4142135623730951	FishBase												
+Chaetodon trifascialis			32.47553253173828																				
+Channallabes apus			140.9217987060547																				
+Chanos chanos	7700.0	AnAge	35599.54296875	2372.0	AnAge	2281.0	AnAge			594847.5982441572	FishBase							15.0	AnAge build 15				
+Charina bottae	219.0	AnAge								5.0	Amniote							26.5	Amniote LHD (Myhrvold 2015)				
+Chelon labrosus	2475.0	AnAge	2546.02734375	1095.0	AnAge	1095.0	AnAge											25.0	AnAge build 15				
+Chelonia mydas	160000.0	AnAge		3650.0	AnAge	3650.0	AnAge	59.0	AnAge	150.0	AnAge	1.03	Amniote	23.9	Amniote	154.5	0.00014937499999999999	75.0	Amniote LHD (Myhrvold 2015)				
+Chelydra serpentina	10250.0	AnAge		3285.0	AnAge	2646.0	AnAge	77.5	Amniote	26.45	Amniote	1.0	Amniote	12.175	Amniote	26.45	0.0011878048780487806	47.0	Amniote LHD (Myhrvold 2015)				
+Chiloscyllium plagiosum			1449.0775146484375															25.0	AnAge build 15				
+Chionomys nivalis	42.01	Amniote		371.23	Amniote			20.96042	Amniote	3.045	Amniote	2.0	Amniote	3.7	Amniote	6.09	0.0880742680314211	2.325	Amniote LHD (Myhrvold 2015)				
+Chlamydotis macqueenii	1502.5	Amniote		545.202	Amniote			23.5	Amniote	2.5	Amniote	1.0	Amniote	68.0	Amniote	2.5	0.045257903494176376	15.0	Amniote LHD (Myhrvold 2015)				
+Chlorocebus sabaeus	5104.25	Amniote		1318.86	Amniote	1825.0	Amniote	167.99	Amniote	1.0	Amniote	1.0	Amniote	325.895	Amniote	1.0	0.06384777391389528	46.0	Amniote LHD (Myhrvold 2015)				
+Chroicocephalus ridibundus	306.0	AnAge		730.0	AnAge	730.0	AnAge	22.0	AnAge	3.0	AnAge	1.0	Amniote	26.0	Amniote	3.0	0.08496732026143791	63.0	Amniote LHD (Myhrvold 2015)				
+Chrysemys picta	371.8	AnAge		2750.0	AnAge	1642.0	AnAge	68.5	Amniote	6.0	Amniote	2.0	Amniote	5.295	Amniote	12.0	0.014241527703066165	61.0	Amniote LHD (Myhrvold 2015)	0.0236	400.0		
+Chrysolophus pictus	625.0	AnAge		365.0	AnAge	365.0	AnAge	22.0	AnAge	10.0	AnAge	1.0	Amniote	14.1	Amniote	10.0	0.02256	13.4	Amniote LHD (Myhrvold 2015)				
+Ciconia maguari	4000.0	AnAge						30.0	Amniote	3.07	Amniote												
+Cinclus cinclus	61.7	AnAge		365.0	AnAge	365.0	AnAge	16.0	Amniote	4.52	Amniote	2.0	Amniote	4.575	Amniote	9.04	0.07414910858995137	10.6	Amniote LHD (Myhrvold 2015)			830.1136363636365	Bird et al. 2020
+Clangula hyemalis	872.0	AnAge		730.0	AnAge	730.0	AnAge	24.0	AnAge	7.0	AnAge	1.0	AnAge	25.0	AnAge	7.0	0.028669724770642203	22.7	Amniote LHD (Myhrvold 2015)			1826.25	Bird et al. 2020
+Clarias gariepinus			10443.6875	730.5	FishBase	730.5	FishBase			54990.90833947008	FishBase							15.0	FishBase				
+Clarias macrocephalus			3798.295654296875							4242.640687119285	FishBase												
+Clemmys guttata	165.4	AnAge		2920.0	AnAge	2920.0	AnAge	77.0	AnAge	3.0	AnAge	1.2	Amniote	6.6	Amniote	3.5999999999999996	0.03990326481257557	30.0	Amniote LHD (Myhrvold 2015)				
+Clinocottus analis			18.719690322875977																				
+Clupea harengus			380.6790771484375	1095.0	AnAge	1095.0	AnAge			26043.80924519299	FishBase							22.0	AnAge build 15				
+Cnephaeus nilssonii																							
+Coilia mystus			17.07790756225586															5.0	FishBase				
+Colius striatus	51.0	AnAge		363.0	AnAge			14.0	AnAge	3.3	Amniote			3.2	Amniote		0.06274509803921569	11.5	AnAge build 15			633.5509259259259	Bird et al. 2020
+Coloeus monedula	246.0	AnAge		730.0	AnAge	730.0	AnAge	18.0	Amniote	4.5	Amniote	1.0	Amniote	7.5	Amniote	4.5	0.03048780487804878	20.33333333	Amniote LHD (Myhrvold 2015)				
+Cololabis saira			136.8361358642578	730.5	FishBase	730.5	FishBase											2.0	AnAge build 15				
+Coluber constrictor	1594.5	AnAge				411.0	AnAge	50.5	Amniote	12.0	Amniote			6.1	Amniote		0.0038256506741925368	10.3	Amniote LHD (Myhrvold 2015)				
+Columba livia	358.7	AnAge		140.0	AnAge	140.0	AnAge	18.0	AnAge	2.0	AnAge	3.0	AnAge	15.2	AnAge	6.0	0.042375243936437136	35.0	Amniote LHD (Myhrvold 2015)			1106.818181818182	Bird et al. 2020
+Columba palumbus	490.0	AnAge		365.0	AnAge	365.0	AnAge	17.0	Amniote	1.9	Amniote	1.5	Amniote	16.8	Amniote	2.8499999999999996	0.03428571428571429	17.66666667	Amniote LHD (Myhrvold 2015)			869.642857142857	Bird et al. 2020
+Conger conger			14146.228515625	3652.5	FishBase	3652.5	FishBase			4898979.485566356	FishBase							20.0	FishBase POPCHAR (tmax)				
+Coregonus lavaretus			1096.7469482421875	1187.0625	FishBase	913.125	FishBase			32054.188046618623	FishBase												
+Corvus moneduloides	309.0	Amniote								2.7	Amniote												
+Corynorhinus townsendii	14.25	AnAge		210.0	AnAge			78.0	AnAge	1.0	AnAge	1.0	AnAge	2.4	AnAge	1.0	0.16842105263157894	21.16666667	Amniote LHD (Myhrvold 2015)				
+Cottoperca gobio			1974.8135986328125																				
+Cottus gobio			24.735559463500977	730.5	FishBase	730.5	FishBase			198.40593925343336	FishBase							5.0	AnAge build 15				
+Cristiceps australis			10.166772842407227																				
+Crocodylus niloticus	94200.0	AnAge		6940.0	AnAge			90.0	Amniote	46.8	Amniote	1.0	Amniote	76.8	Amniote	46.8	0.0008152866242038216						
+Crotalus helleri																		31.0	ReptTraits v1-2				
+Cryptacanthodes maculatus			351.2122802734375																				
+Ctenodactylus gundi	288.8	AnAge		319.0	AnAge			74.0	AnAge	1.9	AnAge	1.0	AnAge	29.9	AnAge	1.9	0.10353185595567867	5.8	Amniote LHD (Myhrvold 2015)			824.216	COMBINE reported
+Cyanocitta cristata	80.8	AnAge		365.0	AnAge	365.0	AnAge	17.0	AnAge	4.0	AnAge	1.0	AnAge	5.5	AnAge	4.0	0.06806930693069307	26.2	Amniote LHD (Myhrvold 2015)			1472.0681818181822	Bird et al. 2020
+Cyanocitta stelleri	99.1	AnAge		365.0	AnAge	365.0	AnAge	16.0	AnAge	4.0	AnAge	1.0	AnAge	8.05	Amniote	4.0	0.08123107971745712	16.1	Amniote LHD (Myhrvold 2015)			1178.2258064516127	Bird et al. 2020
+Cyanocorax yucatanicus	118.0	Amniote								5.0	Amniote												
+Cyclopterus lumpus			1692.2890625	1461.0	FishBase	1278.375	FishBase			145106.2046799866	FishBase							13.0	FishBase				
+Cyclura pinguis	4964.89	Amniote								14.0	Amniote	1.0	Amniote	41.05	Amniote	14.0	0.008268058305420663	3.2	Amniote LHD (Myhrvold 2015)				
+Cygnus columbianus	6350.0	AnAge		730.0	AnAge	730.0	AnAge	31.0	AnAge	4.0	AnAge	1.0	AnAge	179.0	AnAge	4.0	0.028188976377952757	24.1	Amniote LHD (Myhrvold 2015)			5661.375000000003	Bird et al. 2020
+Cygnus olor	8300.0	AnAge		1095.0	AnAge	1095.0	AnAge	36.0	AnAge	5.3	AnAge	1.0	AnAge	225.0	AnAge	5.3	0.02710843373493976					3530.75	Bird et al. 2020
+Cynocephalus volans	1300.0	AnAge						105.0	AnAge	1.0	AnAge			38.5	AnAge		0.029615384615384616	17.5	Amniote LHD (Myhrvold 2015)				
+Cyprinella venusta			13.32162857055664																				
+Dama dama	70000.0	AnAge		487.0	AnAge	507.0	AnAge	233.0	AnAge	1.0	AnAge	1.0	AnAge	4500.0	AnAge	1.0	0.06428571428571428					3286.095	COMBINE reported
+Danio aesculapii			0.07831162959337234																				
+Danio kyathit			0.12710633873939514																				
+Darevskia unisexualis	4.9	Amniote						44.0	Amniote	5.0	Amniote	1.4	Amniote	0.38	Amniote	7.0	0.07755102040816327	8.0	ReptTraits v1-2				
+Dasypus novemcinctus	5500.0	AnAge		365.0	AnAge	365.0	AnAge	133.0	AnAge	4.0	AnAge	1.0	AnAge	66.0	AnAge	4.0	0.012	22.33333333	Amniote LHD (Myhrvold 2015)	4.655	3413.7	1825.0	COMBINE reported
+Delphinus delphis	80000.0	AnAge		1754.0	AnAge	1583.0	AnAge	301.0	AnAge	1.0	AnAge	0.4	AnAge	7000.0	AnAge	0.4	0.0875	29.025	Amniote LHD (Myhrvold 2015)			3545.591	COMBINE reported
+Dendropsophus ebraccatus																							
+Denticeps clupeoides			12.174468040466309							642.569840562098	FishBase												
+Dermochelys coriacea	420000.0	AnAge		4748.0	AnAge			60.0	AnAge	105.0	AnAge	5.0	Amniote	46.1	Amniote	525.0	0.00010976190476190477						
+Desmodus rotundus	33.2	AnAge		285.0	AnAge	285.0	AnAge	189.0	AnAge	1.0	AnAge	2.0	AnAge	8.0	AnAge	2.0	0.24096385542168672	29.2	Amniote LHD (Myhrvold 2015)	0.194	29.4	2779.798	COMBINE reported
+Diadophis punctatus	161.0	Amniote				410.805	Amniote	42.0	Amniote	4.1	Amniote												
+Dibamus																							
+Diplotaxodon limnothrissa			27.502944946289062																				
+Dipodomys merriami	42.0	AnAge		102.0	AnAge			28.0	AnAge	2.3	AnAge	1.6	AnAge	2.92	AnAge	3.6799999999999997	0.06952380952380952	9.7	Amniote LHD (Myhrvold 2015)	0.246	37.6	688.092	COMBINE reported
+Diretmus argenteus			201.33529663085938																				
+Doryrhina cyclops																							
+Dromaius novaehollandiae	38925.0	AnAge		727.0	AnAge			56.0	Amniote	9.5	Amniote	1.499938019	Amniote	579.6	Amniote	14.249411180500001	0.014890173410404625	16.6	Amniote LHD (Myhrvold 2015)				
+Dromiciops gliroides	24.05	AnAge		730.0	AnAge	730.0	AnAge			3.0	AnAge	1.1	Amniote			3.3000000000000003		3.491666667	Amniote LHD (Myhrvold 2015)				
+Dugong dugon	360000.0	AnAge		3470.0	AnAge	3470.0	AnAge	374.0	AnAge	1.0	AnAge	0.2	AnAge	27500.0	AnAge	0.2	0.0763888888888889	73.0	Amniote LHD (Myhrvold 2015)			10246.24	COMBINE reported
+Echeneis naucrates			2064.486572265625																				
+Echiichthys vipera			51.29058074951172																				
+Electrona antarctica			8.033501625061035	913.125	FishBase	913.125	FishBase											4.0	FishBase				
+Elephas maximus	3178000.0	AnAge		3287.0	AnAge	3287.0	AnAge	644.0	AnAge	1.0	AnAge	0.2	AnAge	107000.0	AnAge	0.2	0.03366897419760856	80.0	Amniote LHD (Myhrvold 2015)	2336.5	3672000.0	8030.0	COMBINE reported
+Eleutherodactylus coqui																		6.0	AmphiBIO v1				
+Elgaria multicarinata	31.5	AnAge						45.66	Amniote	12.0	Amniote	2.0	Amniote	2.46	Amniote	24.0	0.07809523809523809	9.8	Amniote LHD (Myhrvold 2015)	0.0132	31.5		
+Emydoidea blandingii	1162.0	AnAge		6500.0	AnAge	4380.0	AnAge	72.5	Amniote	8.0	AnAge	1.5	Amniote	12.2	Amniote	12.0	0.010499139414802065						
+Emys orbicularis								90.0	Amniote	9.0	Amniote							120.0	Amniote LHD (Myhrvold 2015)				
+Enhydra lutris	25850.0	AnAge		974.0	AnAge	1369.0	AnAge	140.0	AnAge	1.0	AnAge	0.8	AnAge	1868.0	AnAge	0.8	0.07226305609284332			98.479	26832.8	5475.0	COMBINE reported
+Enoplosus armatus			216.06703186035156																				
+Epinephelus malabaricus			59456.5234375							344260.8098694942	FishBase												
+Epinephelus rankini																							
+Equus caballus	300000.0	AnAge		914.0	AnAge	973.0	AnAge	337.0	AnAge	1.0	AnAge	1.0	AnAge	38000.0	AnAge	1.0	0.12666666666666668	62.0	Amniote LHD (Myhrvold 2015)				
+Erethizon dorsatum																		23.38	COMBINE v1 (reported)			3011.158	COMBINE reported
+Eretmochelys imbricata	67000.0	AnAge		1277.0	AnAge	1277.0	AnAge	60.0	AnAge	136.05	Amniote	3.0	Amniote	14.5	Amniote	408.15000000000003	0.0002164179104477612	20.0	Amniote LHD (Myhrvold 2015)				
+Erithacus rubecula	17.3	AnAge		365.0	AnAge	365.0	AnAge	14.0	Amniote	5.17	Amniote	2.0	Amniote	2.45	Amniote	10.34	0.1416184971098266	19.33333333	Amniote LHD (Myhrvold 2015)	0.281	17.6	702.4038461538461	Bird et al. 2020
+Erpetoichthys calabaricus			47.97235870361328							415.9687488261588	FishBase												
+Erythrolamprus reginae	82.0	Amniote								6.0	Amniote												
+Eucyclogobius newberryi			0.42025133967399597																				
+Eudromia elegans	678.0	Amniote						20.0	Amniote	7.0	Amniote	2.0	Amniote	43.0	Amniote	14.0	0.06342182890855458						
+Euleptes europaea								91.5	Amniote	2.0	Amniote	2.5	Amniote			5.0		21.0	ReptTraits v1-2				
+Eumetopias jubatus	415000.0	AnAge		1780.0	AnAge	2420.0	AnAge	274.0	AnAge	1.0	AnAge	1.0	AnAge	19000.0	AnAge	1.0	0.04578313253012048					3650.0	COMBINE reported
+Eumicrotremus spinosus			3.5303399562835693																				
+Eutrigla gurnardus			507.8222961425781	1369.6875	FishBase	1278.375	FishBase			244948.97427831782	FishBase							21.0	FishBase POPCHAR (tmax)				
+Excalfactoria chinensis	45.0	AnAge						16.5	Amniote	6.0	Amniote	1.0	Amniote	4.8	Amniote	6.0	0.10666666666666666	5.0	AnAge build 15				
+Falco naumanni	152.5	AnAge		365.0	AnAge	365.0	AnAge	27.75	Amniote	4.2	Amniote	1.0	Amniote	16.0	Amniote	4.2	0.10491803278688525	10.91666667	Amniote LHD (Myhrvold 2015)				
+Foetorepus agassizii			19.981727600097656																				
+Fringilla coelebs	20.7	AnAge		365.0	AnAge	365.0	AnAge	12.5	Amniote	4.5	Amniote	1.0	Amniote	1.27	Amniote	4.5	0.06135265700483092	29.0	Amniote LHD (Myhrvold 2015)	0.373	21.0	890.8536585365852	Bird et al. 2020
+Fundulus diaphanus			5.024684906005859																				
+Gadus macrocephalus	12485.0	AnAge	5521.7939453125	1514.0	AnAge	1552.3125	FishBase			1732050.8075688772	FishBase							18.0	AnAge build 15				
+Gadus morhua	52800.0	AnAge	23395.8828125	790.0	AnAge	778.0	AnAge			1581138.8300841898	FishBase							25.0	AnAge build 15				
+Gallinula chloropus	392.0	AnAge		365.0	AnAge	365.0	AnAge	19.0	AnAge	9.0	AnAge	2.0	AnAge	11.3	AnAge	18.0	0.0288265306122449	18.6	Amniote LHD (Myhrvold 2015)			961.1842105263158	Bird et al. 2020
+Gallus gallus	779.8	AnAge						20.5	Amniote	6.0	Amniote	1.0	Amniote	25.0	Amniote	6.0	0.03205950243652219	30.0	Amniote LHD (Myhrvold 2015)	6.005	2710.0		
+Gambelia wislizenii	43.69	Amniote						60.0	Amniote	6.0	Amniote	1.0	Amniote	1.23	Amniote	6.0	0.0281528953994049	9.8	ReptTraits v1-2				
+Gasterosteus aculeatus			4.548091888427734	547.875	FishBase	547.875	FishBase			236.24515496597098	FishBase							8.0	AnAge build 15				
+Gavia stellata	1816.0	AnAge		1095.0	AnAge	1095.0	AnAge	28.0	AnAge	2.0	AnAge	1.0	AnAge	54.8	AnAge	2.0	0.03017621145374449	23.7	Amniote LHD (Myhrvold 2015)			2830.6874999999995	Bird et al. 2020
+Gavialis gangeticus	153000.0	AnAge		3652.0	AnAge	4748.0	AnAge	70.0	AnAge	38.90024783	Amniote	1.0	Amniote	102.5	Amniote	38.90024783	0.0006699346405228758						
+Geothlypis trichas	9.5	AnAge		365.0	AnAge	365.0	AnAge	12.0	AnAge	4.0	AnAge	1.5	AnAge	1.74	AnAge	6.0	0.1831578947368421	11.5	Amniote LHD (Myhrvold 2015)	0.17622	10.6	730.5	Bird et al. 2020
+Geotrypetes seraphini																							
+Gila orcuttii			240.10154724121094															4.0	AnAge build 15				
+Globicephala melas	1060000.0	AnAge		2470.0	AnAge	4380.0	AnAge	450.0	AnAge	1.0	AnAge	0.2	AnAge	109667.0	AnAge	0.2	0.10345943396226415	60.0	Amniote LHD (Myhrvold 2015)			8760.0	COMBINE reported
+Glossophaga mutica	10.0	AnAge						106.0	AnAge	1.0	AnAge	2.0	AnAge			2.0		11.0	AnAge build 15	0.164	9.6		
+Glyptemys insculpta	968.2	AnAge		5840.0	AnAge	5840.0	AnAge	67.0	Amniote	8.0	Amniote	1.5	Amniote	13.49	Amniote	12.0	0.01393307167940508	60.0	Amniote LHD (Myhrvold 2015)				
+Gobio gobio			26.24983787536621	913.125	FishBase	913.125	FishBase			1732.0508075688772	FishBase							8.0	AnAge build 15				
+Gobius niger			52.18653106689453	292.0	AnAge	292.0	AnAge			2449.489742783178	FishBase							5.0	AnAge build 15				
+Gopherus evgoodei	2784.0	AnAge		5500.0	AnAge	5500.0	AnAge	118.0	AnAge	8.0	AnAge							62.8	AnAge build 15				
+Gopherus flavomarginatus								90.0	Amniote	5.2	Amniote	1.3	Amniote			6.760000000000001		4.8	Amniote LHD (Myhrvold 2015)				
+Gorilla beringei	139842.0	Amniote		3091.06	Amniote	5478.75	Amniote	257.0	Amniote	1.0	Amniote	0.3	Amniote	2077.5	Amniote	0.3	0.014856051829922341					7300.0	COMBINE reported
+Gorilla gorilla	139842.0	AnAge		2829.0	AnAge	4015.0	AnAge	256.0	AnAge	1.0	AnAge	0.3	AnAge	2061.4	AnAge	0.3	0.014740921897570116	55.4	Amniote LHD (Myhrvold 2015)			8030.0	COMBINE reported
+Gouania willdenowi			0.3034358620643616																				
+Grampus griseus	425000.0	AnAge		3652.0	AnAge	3652.0	AnAge	365.0	AnAge	1.0	AnAge	0.416666667	Amniote	20000.0	Amniote	0.416666667	0.047058823529411764	42.5	Amniote LHD (Myhrvold 2015)			7300.0	COMBINE reported
+Graptemys geographica	1138.0	AnAge		5110.0	AnAge			75.0	Amniote	12.0	Amniote	2.0	Amniote	11.23	Amniote	24.0	0.009868189806678383	19.96666667	Amniote LHD (Myhrvold 2015)				
+Grus americana	7500.0	AnAge		1460.0	AnAge	1460.0	AnAge	31.0	AnAge	2.0	AnAge	1.0	Amniote	150.0	AnAge	2.0	0.02					3490.166666666666	Bird et al. 2020
+Grus grus	5500.0	AnAge		1825.0	AnAge	1825.0	AnAge	30.0	Amniote	2.0	Amniote	1.0	Amniote	121.1	Amniote	2.0	0.02201818181818182						
+Guaruba guarouba	250.0	AnAge								3.0	Amniote							23.2	Amniote LHD (Myhrvold 2015)				
+Gymnocephalus cernua			43.86488723754883	639.1875	FishBase	547.875	FishBase			79811.41919058617	FishBase							10.0	FishBase				
+Gymnodraco acuticeps			102.35204315185547																				
+Gymnoscopelus braueri			38.957454681396484															6.0	FishBase POPCHAR (tmax)				
+Gymnoscopelus microlampas			5.2919745445251465																				
+Gypaetus barbatus	5070.0	AnAge		2544.0	AnAge			55.75	Amniote	1.5	Amniote	1.0	Amniote	220.0	Amniote	1.5	0.04339250493096647						
+Haemorhous mexicanus	21.4	AnAge		363.0	AnAge			14.0	AnAge	4.0	AnAge	3.0	AnAge	2.07	Amniote	12.0	0.09672897196261682	11.6	Amniote LHD (Myhrvold 2015)	0.3108	20.4	702.4038461538461	Bird et al. 2020
+Halichoerus grypus	268000.0	AnAge		1460.0	AnAge	1887.0	AnAge	240.0	AnAge	1.0	AnAge	0.9	AnAge	14000.0	AnAge	0.9	0.05223880597014925	46.6725	Amniote LHD (Myhrvold 2015)			5110.0	COMBINE reported
+Harpagifer antarcticus			2.9278109073638916							790.5694150420949	FishBase												
+Harpia harpyja	4800.0	AnAge		1817.0	AnAge			55.0	Amniote	2.0	Amniote	0.5	Amniote	143.0	Amniote	1.0	0.029791666666666668						
+Heliangelus exortis	4.6	Amniote								2.0	Amniote			0.6	Amniote		0.13043478260869565						
+Hemiprocne comata	20.7625	Amniote								1.0	Amniote												
+Hemiscyllium ocellatum			2092.77001953125																				
+Heptranchias perlo			2759.822998046875							13.416407864998739	FishBase												
+Heterocephalus glaber	35.0	AnAge		228.0	AnAge			70.0	AnAge	7.0	AnAge	3.5	AnAge	2.0	AnAge	24.5	0.05714285714285714			0.128	35.3		
+Heterodontus francisci			4463.88134765625																				
+Heterohyrax brucei	2456.7	AnAge		494.0	AnAge	494.0	AnAge	229.0	AnAge	1.9	AnAge	1.0	AnAge	225.0	AnAge	1.9	0.09158627427036269	14.0	Amniote LHD (Myhrvold 2015)	3.872	1604.4	2139.155	COMBINE reported
+Hippopotamus amphibius	3750000.0	AnAge		1279.0	AnAge	1279.0	AnAge	234.0	AnAge	1.0	AnAge	0.6	AnAge	40000.0	AnAge	0.6	0.010666666666666666	61.2	Amniote LHD (Myhrvold 2015)			3650.0	COMBINE reported
+Hipposideros larvatus	19.95	Amniote								0.98	Amniote			3.75	Amniote		0.1879699248120301						
+Hirundo rustica	18.3	AnAge		365.0	AnAge	365.0	AnAge	15.0	AnAge	6.0	AnAge	2.0	AnAge	2.3	AnAge	12.0	0.1256830601092896	16.0	Amniote LHD (Myhrvold 2015)	0.3158	18.0	730.5	Bird et al. 2020
+Homo sapiens	62035.0	AnAge		4745.0	AnAge	5110.0	AnAge	280.0	AnAge	1.0	AnAge	0.3	AnAge	3312.5	AnAge	0.3	0.05339727573144193	122.5	Amniote LHD (Myhrvold 2015)	82.78	70000.0		
+Hoplias malabaricus			1042.1160888671875																				
+Hydrolagus colliei			1300.1939697265625			4383.0	FishBase											21.0	FishBase POPGROWTH (tmax)				
+Hypanus sabinus			62586.9453125																				
+Hyperoodon ampullatus	6500000.0	AnAge		3652.0	AnAge	3287.0	AnAge	365.0	AnAge	1.0	AnAge	1.0	AnAge			1.0						6460.5	COMBINE reported
+Hyperoplus immaculatus			87.57291412353516																				
+Inia geoffrensis	84000.0	AnAge		1826.0	AnAge	1826.0	AnAge	287.0	AnAge	1.0	AnAge	0.666666667	Amniote	6800.0	AnAge	0.666666667	0.08095238095238096						
+Jaculus jaculus	55.0	AnAge		327.0	AnAge	137.0	AnAge	38.0	AnAge	3.0	AnAge	1.5	AnAge	2.0	AnAge	4.5	0.03636363636363636	7.3	Amniote LHD (Myhrvold 2015)	0.515	75.0	919.856	COMBINE reported
+Labrus bergylta	2392.5	AnAge	1042.2855224609375	2737.0	AnAge	730.5	FishBase											29.0	AnAge build 15				
+Labrus mixtus			418.7803649902344	730.5	FishBase	730.5	FishBase											20.0	FishBase				
+Lagenorhynchus albirostris	183317.43	Amniote		5844.0	Amniote	4748.25	Amniote	334.7	Amniote	1.0	Amniote			40000.0	Amniote		0.2182007461047212						
+Lagopus muta	535.5	AnAge		363.0	AnAge			21.5	Amniote	7.0	Amniote	1.0	Amniote	12.5	Amniote	7.0	0.02334267040149393	6.083333333	Amniote LHD (Myhrvold 2015)			1014.5833333333333	Bird et al. 2020
+Lampetra fluviatilis	82.5	AnAge	57.53740692138672	2250.0	AnAge	2250.0	AnAge			12649.110640673518	FishBase							10.0	AnAge build 15				
+Lampris incognitus																							
+Larus argentatus	1094.0	AnAge		1825.0	AnAge	1460.0	AnAge	26.0	AnAge	3.0	AnAge	1.0	AnAge	67.5	AnAge	3.0	0.06170018281535649	49.0	Amniote LHD (Myhrvold 2015)	4.817	1000.0	4598.829545454546	Bird et al. 2020
+Larus fuscus	766.2	AnAge		1460.0	AnAge	1460.0	AnAge	26.0	Amniote	2.7	Amniote	1.0	Amniote	57.5	Amniote	2.7	0.07504567997911772	49.0	Amniote LHD (Myhrvold 2015)			5154.083333333335	Bird et al. 2020
+Larus michahellis	1089.5	AnAge		1460.0	AnAge	1460.0	AnAge	26.0	Amniote	2.6	Amniote	1.0	Amniote	62.25	Amniote	2.6	0.05713630105553006	49.0	Amniote LHD (Myhrvold 2015)				
+Laterallus jamaicensis	33.2125	Amniote								7.2	Amniote			5.5	Amniote		0.16560030109145654	2.4	Amniote LHD (Myhrvold 2015)				
+Lathamus discolor	64.675	Amniote						20.0	Amniote	4.225	Amniote			5.95	Amniote		0.09199845380749903						
+Lemur catta	2555.0	AnAge		595.0	AnAge	912.0	AnAge	135.0	AnAge	1.1	AnAge	0.9	AnAge	70.6	AnAge	0.9900000000000001	0.027632093933463796	37.3	Amniote LHD (Myhrvold 2015)			2920.0	COMBINE reported
+Lepidochelys kempii	40500.0	AnAge		2190.0	AnAge	2190.0	AnAge	60.0	AnAge	110.0	AnAge	1.37	Amniote	19.6	Amniote	150.70000000000002	0.00048395061728395065						
+Lepidochelys olivacea	102000.0	Amniote		3652.5	Amniote	3650.0	Amniote	60.0	Amniote	110.5	Amniote	1.34	Amniote	19.85	Amniote	148.07000000000002	0.0001946078431372549						
+Lepisosteus oculatus	2442.0	AnAge	7940.41015625	1278.375	FishBase	1004.4375	FishBase			4944.699788662604	FishBase							18.0	AnAge build 15				
+Leptoclinus maculatus			7.525601863861084	2556.75	FishBase	2191.5	FishBase			1612.5393018466248	FishBase							12.0	FishBase POPCHAR (tmax)				
+Leptodactylus fuscus																							
+Leptosomus discolor	260.75	Amniote																					
+Lepus timidus	4175.0	AnAge		266.0	AnAge			50.0	AnAge	2.0	AnAge	2.1	AnAge	107.93	AnAge	4.2	0.025851497005988027	18.0	Amniote LHD (Myhrvold 2015)	8.443	3014.5		
+Lethrinus nebulosus	4620.0	AnAge	2965.837890625	2299.0	AnAge	1898.0	AnAge											27.0	AnAge build 15				
+Leuciscus idus	2200.0	AnAge	3608.9619140625	2007.0	AnAge	1825.0	AnAge			66678.33231267861	FishBase							29.8	AnAge build 15				
+Leucopleurus acutus																							
+Leuresthes tenuis			12.296500205993652	547.875	FishBase	547.875	FishBase											8.0	AnAge build 15				
+Liasis olivaceus	25252.0	Amniote						76.0	Amniote	18.1	Amniote			71.2	Amniote		0.0028195786472358627						
+Limanda limanda			360.6974182128906	949.6499633789062	FishBase	913.125	FishBase			86602.54037844387	FishBase							12.0	FishBase				
+Liparis gibbus			591.4244995117188							6928.203230275509	FishBase												
+Lipophrys pholis			17.81136703491211															10.0	AnAge build 15				
+Lithobates clamitans				730.0	AnAge	730.0	AnAge			4000.0	AnAge							10.0	AnAge build 15				
+Lithobates pipiens	29.0222	AnAge		730.0	AnAge	365.0	AnAge			4146.0	AnAge									0.00576	21.6		
+Lithobates septentrionalis				730.0	AnAge	547.0	AnAge			2250.0	AnAge												
+Lonchura striata	12.3	AnAge						13.5	Amniote	5.0	Amniote			0.955	Amniote		0.07764227642276422	10.0	Amniote LHD (Myhrvold 2015)	0.21538	10.3		
+Lophius americanus	12430.0	AnAge	6431.880859375							915088.6988702243	FishBase							30.0	AnAge build 15				
+Loxodonta africana	4800000.0	AnAge		4018.0	AnAge	3650.0	AnAge	670.0	AnAge	1.0	AnAge	0.2	AnAge	105000.0	AnAge	0.2	0.021875	80.0	Amniote LHD (Myhrvold 2015)			9125.0	COMBINE reported
+Lycaon pictus	26500.0	AnAge		639.0	AnAge	639.0	AnAge	72.0	AnAge	8.0	AnAge	1.0	AnAge	318.0	AnAge	8.0	0.012			33.01	8750.0	2034.717	COMBINE reported
+Lycodopsis pacificus																		5.0	FishBase				
+Macaca fascicularis	6362.5	AnAge		1238.0	AnAge	1544.0	AnAge	165.0	AnAge	1.0	AnAge	0.9	AnAge	320.0	AnAge	0.9	0.05029469548133595					5076.836	COMBINE reported
+Macaca mulatta	8235.0	AnAge		1231.0	AnAge	2007.0	AnAge	165.0	AnAge	1.0	AnAge	1.0	AnAge	464.0	AnAge	1.0	0.05634486945962356	40.0	Amniote LHD (Myhrvold 2015)			5058.9	COMBINE reported
+Macaca nemestrina	7912.5	AnAge		1125.0	AnAge	1095.0	AnAge	172.0	AnAge	1.0	AnAge	0.8	AnAge	462.5	AnAge	0.8	0.05845181674565561	37.6	Amniote LHD (Myhrvold 2015)			4015.0	COMBINE reported
+Macrochelys suwanniensis																							
+Macrovipera schweizeri	1306.0	Amniote						43.0	Amniote	7.5	Amniote			14.1	Amniote		0.010796324655436448						
+Malaclemys terrapin	720.0	AnAge		2190.0	AnAge	910.0	AnAge	84.0	AnAge	9.0	AnAge	1.5	Amniote	5.8	Amniote	13.5	0.008055555555555555	14.1	Amniote LHD (Myhrvold 2015)	0.140702	720.0		
+Malacoraja senta			518.8330688476562	2092.0	AnAge																		
+Manis pentadactyla	2350.0	AnAge		755.0	AnAge					1.0	AnAge	1.0	AnAge	92.5	AnAge	1.0	0.039361702127659576	15.225	Amniote LHD (Myhrvold 2015)	3.727	3637.5	1825.0	COMBINE reported
+Marmota flaviventris	3500.0	AnAge		730.0	AnAge	730.0	AnAge	30.0	AnAge	4.0	AnAge	0.9	AnAge	33.8	AnAge	3.6	0.009657142857142857	21.2	Amniote LHD (Myhrvold 2015)	8.626	4295.0	2063.71	COMBINE reported
+Marmota vancouverensis	4750.0	AnAge		1186.0	AnAge			30.0	AnAge	3.3	AnAge	0.5	AnAge			1.65						2190.0	COMBINE reported
+Mastacembelus armatus			532.1229248046875																				
+Masticophis lateralis																							
+Melanerpes formicivorus	79.7	AnAge		694.0	AnAge	766.0	AnAge	14.0	AnAge	4.0	AnAge	2.0	AnAge	4.7	AnAge	8.0	0.05897114178168131	17.25	Amniote LHD (Myhrvold 2015)	0.737	73.0	1352.412162162162	Bird et al. 2020
+Melanostigma gelatinosum			35.01329040527344																				
+Meleagris gallopavo	6050.0	AnAge		304.0	AnAge	365.0	AnAge	28.0	AnAge	11.0	AnAge	1.0	AnAge	47.0	AnAge	11.0	0.007768595041322314	13.0	Amniote LHD (Myhrvold 2015)			719.7573529411765	Bird et al. 2020
+Meles meles	13000.0	AnAge		365.0	AnAge	365.0	AnAge	49.0	AnAge	3.0	AnAge	1.0	AnAge	80.0	AnAge	3.0	0.006153846153846154			16.647	11050.0	2161.248	COMBINE reported
+Melospiza georgiana	16.1	AnAge		365.0	AnAge	365.0	AnAge	13.0	AnAge	4.0	AnAge	1.5	AnAge	1.46	AnAge	6.0	0.09068322981366458	7.75	Amniote LHD (Myhrvold 2015)	0.211	14.9	640.7894736842105	Bird et al. 2020
+Melospiza melodia	22.7	AnAge		365.0	AnAge	365.0	AnAge	12.0	AnAge	4.0	AnAge	2.5	AnAge	1.5	AnAge	10.0	0.06607929515418502	12.0	Amniote LHD (Myhrvold 2015)	0.25	19.1	716.1764705882352	Bird et al. 2020
+Menidia menidia			6.372771263122559							218.6161018772405	FishBase							2.0	AnAge build 15				
+Mergus octosetaceus	983.0	Amniote																					
+Mesoplodon bidens	2350000.0	Amniote						365.232	Amniote	1.0	Amniote												
+Mesoplodon mirus	2100000.0	Amniote								0.97	Amniote												
+Microcaecilia unicolor																							
+Microcebus murinus	64.8	AnAge		243.0	AnAge	243.0	AnAge	61.0	AnAge	2.0	AnAge	1.0	AnAge	6.0	AnAge	2.0	0.0925925925925926	18.2	Amniote LHD (Myhrvold 2015)			2053.515	COMBINE reported
+Microchirus variegatus			219.22772216796875	1095.75	FishBase													14.0	AnAge build 15				
+Microstomus kitt	1600.0	AnAge	835.2720947265625	1460.0	AnAge	1460.0	AnAge			172592.1615464934	FishBase							23.0	AnAge build 15				
+Microtus californicus	53.5	Amniote		23.81	Amniote	42.0	Amniote	21.18	Amniote	4.62	Amniote	4.915	Amniote	3.055	Amniote	22.7073	0.05710280373831776	2.083333333	Amniote LHD (Myhrvold 2015)				
+Microtus pennsylvanicus	49.0	AnAge		29.0	AnAge	37.0	AnAge	21.0	AnAge	5.5	AnAge	2.6	AnAge	2.46	AnAge	14.3	0.05020408163265306	2.908333333	Amniote LHD (Myhrvold 2015)	0.428	38.2	128.979	COMBINE reported
+Miniopterus schreibersii	13.0	AnAge		577.0	AnAge	730.0	AnAge	100.0	AnAge	1.0	AnAge	1.0	AnAge	2.8	AnAge	1.0	0.21538461538461537			0.145	10.9	1995.699	COMBINE reported
+Mirounga angustirostris	1600000.0	AnAge		1095.0	AnAge	1826.0	AnAge	252.0	AnAge	1.0	AnAge	1.0	AnAge	37500.0	AnAge	1.0	0.0234375					3184.473	COMBINE reported
+Mobula birostris	1650000.0	AnAge	9698.76953125	2190.0	AnAge					1.0	FishBase							20.0	AnAge build 15				
+Molossus alvarezi																							
+Molossus nigricans																							
+Monodelphis domestica	105.0	AnAge		122.0	AnAge	122.0	AnAge	15.0	AnAge	9.0	AnAge	4.0	AnAge	0.1	AnAge	36.0	0.0009523809523809524	6.0	Amniote LHD (Myhrvold 2015)	0.335	104.0	717.043	COMBINE reported
+Mops condylurus	26.59	Amniote		285.63	Amniote			88.64	Amniote	1.0	Amniote	2.0	Amniote	8.03	Amniote	2.0	0.30199323053779614						
+Morphnus guianensis	1750.0	Amniote								2.0	Amniote			117.0	Amniote		0.06685714285714285						
+Morus bassanus	2950.0	AnAge		730.0	AnAge	1095.0	AnAge	43.0	AnAge	1.0	AnAge	1.0	AnAge	80.0	AnAge	1.0	0.02711864406779661	37.417	Amniote LHD (Myhrvold 2015)			7183.249999999994	Bird et al. 2020
+Motacilla alba	24.1	AnAge		365.0	AnAge	365.0	AnAge	13.0	AnAge	5.0	AnAge	1.0	AnAge	1.65	Amniote	5.0	0.06846473029045642	13.66666667	Amniote LHD (Myhrvold 2015)	0.3	18.0	702.4038461538461	Bird et al. 2020
+Moxostoma hubbsi			1166.3399658203125																				
+Muntiacus reevesi	18000.0	AnAge		274.0	AnAge			199.0	AnAge	1.0	AnAge	1.5	AnAge	1050.0	AnAge	1.5	0.058333333333333334	23.2	Amniote LHD (Myhrvold 2015)			2931.795	COMBINE reported
+Mus pahari																							
+Mustela nivalis	46.9	AnAge		120.0	AnAge	120.0	AnAge	36.0	AnAge	5.0	AnAge	1.5	AnAge	2.6	AnAge	7.5	0.05543710021321962					1194.194	COMBINE reported
+Mustelus asterias			3378.322265625	894.862548828125	FishBase	913.125	FishBase			9.595611337979378	FishBase												
+Myotis daubentonii	8.5	AnAge		730.0	AnAge	730.0	AnAge	54.0	AnAge	1.0	AnAge	1.0	AnAge	2.09	AnAge	1.0	0.24588235294117644	28.0	Amniote LHD (Myhrvold 2015)			3298.504	COMBINE reported
+Myotis emarginatus	11.0	AnAge		456.0	AnAge	456.0	AnAge			1.0	AnAge	1.0	AnAge			1.0		22.7	Amniote LHD (Myhrvold 2015)			2542.773	COMBINE reported
+Myotis mystacinus	5.3	AnAge		365.0	AnAge	456.0	AnAge			1.0	AnAge	1.0	Amniote			1.0		24.0	Amniote LHD (Myhrvold 2015)			2864.16	COMBINE reported
+Myotis nattereri	7.5	AnAge								1.0	AnAge	1.0	AnAge			1.0		23.7	Amniote LHD (Myhrvold 2015)				
+Myotis yumanensis	6.25	AnAge		365.0	AnAge	365.0	AnAge			1.0	AnAge	1.0	AnAge	0.79	AnAge	1.0	0.1264	14.0	Amniote LHD (Myhrvold 2015)	0.047	5.0		
+Myripristis murdjan			1403.4354248046875																				
+Myxine glutinosa			327.0953063964844	1095.75	FishBase	1095.75	FishBase			24.49489742783178	FishBase												
+Nannobrachium achirus																							
+Nansenia antarctica			31.01726531982422																				
+Narcine bancroftii			608.11083984375																				
+Natator depressus	74400.0	Amniote						50.1	Amniote	52.8	Amniote	2.42	Amniote	39.3	Amniote	127.776	0.0005282258064516129						
+Natrix helvetica	96.25	AnAge		1460.0	AnAge	1460.0	AnAge											20.0	AnAge build 15	0.0295	94.2		
+Neoarius graeffei			1243.5438232421875																				
+Neofelis nebulosa	19500.0	AnAge		730.0	AnAge	1095.0	AnAge	89.0	AnAge	2.0	AnAge			170.0	AnAge		0.008717948717948718					2550.888	COMBINE reported
+Neogale vison	925.0	AnAge		334.0	AnAge	371.0	AnAge	42.0	AnAge	4.5	AnAge	1.0	AnAge	8.5	AnAge	4.5	0.009189189189189189	11.4	AnAge build 15	2.722	660.0		
+Neostethus bicornis			0.03329818323254585																				
+Neosynchiropus ocellatus																							
+Nesoenas mayeri	315.0	Amniote								2.0	Amniote												
+Netta rufina	1118.0	AnAge		365.0	AnAge	365.0	AnAge	27.0	Amniote	9.0	Amniote	1.0	Amniote	36.0	Amniote	9.0	0.03220035778175313	8.75	Amniote LHD (Myhrvold 2015)				
+Nomascus leucogenys	6000.0	AnAge		3069.0	AnAge			208.0	AnAge	1.0	Amniote			497.0	AnAge		0.08283333333333333	46.1	Amniote LHD (Myhrvold 2015)			5475.0	COMBINE reported
+Notechis scutatus				288.0	AnAge	240.0	AnAge			15.5	Amniote	1.0	Amniote	6.75	Amniote	15.5							
+Notolepis coatsorum																							
+Notoscopelus elongatus			10.228069305419922																				
+Notothenia rossii	5500.0	AnAge	2910.700927734375	2374.125	FishBase	1826.25	FishBase			43646.21568953978	FishBase							16.0	AnAge build 15				
+Numenius arquata	728.0	AnAge		730.0	AnAge	730.0	AnAge	28.8	Amniote	4.0	Amniote	1.0	Amniote	50.0	Amniote	4.0	0.06868131868131869	31.83333333	Amniote LHD (Myhrvold 2015)			2513.7794117647054	Bird et al. 2020
+Nyctalus leisleri	16.0	AnAge								1.5	AnAge	1.0	AnAge			1.5		16.0	Amniote LHD (Myhrvold 2015)				
+Nycticebus coucang	890.5	AnAge		578.0	AnAge			188.0	AnAge	1.0	AnAge	1.0	AnAge	48.2	AnAge	1.0	0.054126895002807415	26.5	Amniote LHD (Myhrvold 2015)	1.504	1128.6	2555.0	COMBINE reported
+Ochotona princeps	100.0	AnAge		347.0	AnAge			30.0	AnAge	3.0	AnAge	2.2	AnAge	9.0	AnAge	6.6000000000000005	0.09	7.316666667	Amniote LHD (Myhrvold 2015)	0.932	109.0	1045.751	COMBINE reported
+Odocoileus hemionus	57000.0	AnAge		478.0	AnAge	503.0	AnAge	207.0	AnAge	1.5	AnAge	1.0	AnAge	2950.0	AnAge	1.5	0.05175438596491228	22.0	Amniote LHD (Myhrvold 2015)			2717.425	COMBINE reported
+Odontesthes bonariensis			229.05978393554688	547.875	FishBase	547.875	FishBase											4.0	FishBase				
+Oncorhynchus clarkii	10230.0	AnAge	2760.78564453125	1095.0	AnAge	1095.0	AnAge			661.1246295759006	FishBase												
+Opisthocomus hoazin	793.0	Amniote						28.0	Amniote	3.0	Amniote			29.35	Amniote		0.037011349306431275						
+Orcinus orca	3987500.0	AnAge		3780.0	AnAge	4930.0	AnAge	435.0	AnAge	1.0	AnAge	0.2	AnAge	180000.0	AnAge	0.2	0.045141065830721					9380.5	COMBINE reported
+Oreonectes platycephalus			2.168980360031128																				
+Oreortyx pictus	233.0	Amniote		363.468	Amniote			24.5	Amniote	10.0	Amniote	1.0	Amniote	11.555	Amniote	10.0	0.049592274678111586						
+Ornithorhynchus anatinus	1250.0	AnAge		548.0	AnAge	548.0	AnAge	17.0	AnAge	2.0	AnAge	1.1	Amniote			2.2		22.6	Amniote LHD (Myhrvold 2015)	1.931	1030.3	2878.755	COMBINE reported
+Osmerus eperlanus			203.5966796875	730.0	AnAge	730.0	AnAge			19486.83298050514	FishBase												
+Ovis aries	80000.0	AnAge		548.0	AnAge	914.0	AnAge	146.0	AnAge	1.58	AnAge	1.0	AnAge	2370.0	AnAge	1.58	0.029625	22.8	Amniote LHD (Myhrvold 2015)				
+Pagrus pagrus			3296.6259765625	803.5499877929688	FishBase	1004.4375	FishBase			154192.33443981578	FishBase							26.0	FishBase				
+Pan paniscus	39925.0	AnAge		3194.0	AnAge			232.0	AnAge	1.0	AnAge	0.2	AnAge	1331.0	AnAge	0.2	0.033337507827175955	55.0	Amniote LHD (Myhrvold 2015)			9125.0	COMBINE reported
+Pan troglodytes	44983.5	AnAge		3376.0	AnAge	2920.0	AnAge	229.0	AnAge	1.0	AnAge	0.2	AnAge	1821.0	AnAge	0.2	0.040481509886958554	74.0	Amniote LHD (Myhrvold 2015)			7300.0	COMBINE reported
+Pangasianodon hypophthalmus			8888.416015625																				
+Pangshura tecta								70.0	Amniote	7.5	Amniote							11.0	Amniote LHD (Myhrvold 2015)				
+Panthera leo	175000.0	AnAge		1095.0	AnAge	1095.0	AnAge	109.0	AnAge	3.0	AnAge	1.0	AnAge	1300.0	AnAge	3.0	0.0074285714285714285	30.0	Amniote LHD (Myhrvold 2015)	94.58	98000.0	2190.0	COMBINE reported
+Panthera onca	81150.0	AnAge		730.0	AnAge	730.0	AnAge	99.0	AnAge	2.0	AnAge	0.5	AnAge	820.0	AnAge	1.0	0.010104744300677758	28.36666667	Amniote LHD (Myhrvold 2015)	62.419	50400.0	3581.681	COMBINE reported
+Panthera pardus	53750.0	AnAge		937.0	AnAge	771.0	AnAge	97.0	AnAge	2.0	AnAge	1.25	AnAge	550.0	AnAge	2.5	0.010232558139534883	27.3	Amniote LHD (Myhrvold 2015)			3400.645	COMBINE reported
+Pantherophis spiloides	6561.0	Amniote		1460.0	Amniote	1460.0	Amniote	67.5	Amniote	14.0	Amniote							33.9	Amniote LHD (Myhrvold 2015)				
+Pantherophis vulpinus	2227.0	Amniote						50.0	Amniote	18.0	Amniote												
+Paralichthys californicus	18150.0	AnAge	13197.33203125	1022.699951171875	FishBase	748.7625122070312	FishBase			10520419.993406221	FishBase							30.0	AnAge build 15				
+Paralichthys olivaceus			3415.2177734375	1095.75	FishBase	1095.75	FishBase			19052558.88325765	FishBase												
+Parambassis ranga			3.0940303802490234															3.0	FishBase POPCHAR (tmax)				
+Passer domesticus	25.3	AnAge		152.0	AnAge	365.0	AnAge	11.0	AnAge	5.0	AnAge	4.0	AnAge	2.02	AnAge	20.0	0.07984189723320158	23.0	Amniote LHD (Myhrvold 2015)			794.0217391304348	Bird et al. 2020
+Passerculus sandwichensis	20.2	AnAge		365.0	AnAge	365.0	AnAge	12.0	AnAge	4.0	AnAge	1.0	AnAge	1.7	AnAge	4.0	0.08415841584158416	6.916666667	Amniote LHD (Myhrvold 2015)	0.221	15.9	869.642857142857	Bird et al. 2020
+Patagioenas fasciata	315.0	AnAge		365.0	AnAge	365.0	AnAge	19.0	AnAge	1.0	AnAge	2.0	Amniote	16.3	Amniote	2.0	0.05174603174603175	29.2	Amniote LHD (Myhrvold 2015)			1269.24375	Bird et al. 2020
+Pelecanus crispus	9550.0	AnAge		1002.0	AnAge	913.0	AnAge	30.5	Amniote	2.75	Amniote	1.0	Amniote	110.0	Amniote	2.75	0.011518324607329843						
+Pelobates fuscus								8.0	AnAge	1740.0	AnAge												
+Pelodytes ibericus																							
+Pempheris klunzingeri			24.839107513427734																				
+Perognathus longimembris	8.0	AnAge		151.0	AnAge			22.0	AnAge	5.0	AnAge	1.25	AnAge	0.9	AnAge	6.25	0.1125	8.333333333	Amniote LHD (Myhrvold 2015)	0.061	8.5	996.453	COMBINE reported
+Peromyscus maniculatus	20.5	AnAge		49.0	AnAge			24.0	AnAge	5.0	AnAge	3.0	AnAge	2.0	AnAge	15.0	0.0975609756097561	8.333333333	Amniote LHD (Myhrvold 2015)	0.219	20.5	940.126	COMBINE reported
+Phaethon aethereus	750.0	AnAge						44.0	AnAge	1.0	AnAge	1.0	Amniote	56.0	Amniote	1.0	0.07466666666666667					3307.541666666666	Bird et al. 2020
+Phaethornis superciliosus	5.75	Amniote								2.0	Amniote			0.85	Amniote		0.14782608695652175						
+Phalacrocorax aristotelis	1773.0	AnAge		1095.0	AnAge	1095.0	AnAge	30.5	Amniote	3.07	Amniote	1.0	Amniote	31.0	Amniote	3.07	0.01748448956570784						
+Phalacrocorax carbo	3628.8	AnAge		1460.0	AnAge	1460.0	AnAge	30.0	AnAge	4.0	AnAge	1.0	AnAge	48.5	AnAge	4.0	0.013365299823633157	27.16666667	Amniote LHD (Myhrvold 2015)			2652.868421052632	Bird et al. 2020
+Phocoena phocoena	52500.0	AnAge		1055.0	AnAge	1461.0	AnAge	320.0	AnAge	1.0	AnAge	1.0	AnAge	7000.0	AnAge	1.0	0.13333333333333333	20.4	Amniote LHD (Myhrvold 2015)	107.675	28500.0	3028.845	COMBINE reported
+Pholis gunnellus			28.762577056884766	730.5	FishBase	730.5	FishBase											5.0	AnAge build 15				
+Phoxinus phoxinus			7.560703277587891	1277.0	AnAge	1277.0	AnAge			447.21359549995793	FishBase							13.0	AnAge build 15				
+Phrynosoma blainvillii	23.44	Amniote						59.5	Amniote	12.0	Amniote	1.2	Amniote	1.26	Amniote	14.399999999999999	0.05375426621160409	1.3	Amniote LHD (Myhrvold 2015)				
+Phyllostomus discolor	43.4	AnAge						105.0	AnAge	1.0	AnAge			7.0	AnAge		0.16129032258064516	9.0	Amniote LHD (Myhrvold 2015)	0.267	33.5		
+Pipistrellus nathusii	10.0	AnAge		91.0	AnAge	91.0	AnAge			2.0	AnAge	1.0	AnAge			2.0		11.0	Amniote LHD (Myhrvold 2015)				
+Pipistrellus pipistrellus	5.0	AnAge		456.0	AnAge	456.0	AnAge	42.0	AnAge	1.2	AnAge	1.0	AnAge	1.125	AnAge	1.2	0.225	16.7	Amniote LHD (Myhrvold 2015)			1962.538	COMBINE reported
+Pipistrellus pygmaeus	5.0	Amniote		456.0	Amniote	456.0	Amniote	42.0	Amniote	1.2	Amniote	1.0	Amniote	1.125	Amniote	1.2	0.225	16.7	Amniote LHD (Myhrvold 2015)				
+Pituophis catenifer	7275.5	AnAge						60.0	Amniote	5.5	Amniote			24.3	Amniote		0.0033399766339083227	33.8	Amniote LHD (Myhrvold 2015)				
+Platalea leucorodia	1868.0	AnAge		1095.0	AnAge	1095.0	AnAge	24.5	Amniote	3.5	Amniote	1.0	Amniote	76.0	Amniote	3.5	0.04068522483940043	30.1	Amniote LHD (Myhrvold 2015)				
+Platichthys flesus	7700.0	AnAge	620.7730712890625	1505.0	AnAge	1049.0	AnAge			785961.6859262289	FishBase							15.0	AnAge build 15				
+Plecotus auritus	7.8	AnAge		365.0	AnAge	365.0	AnAge	65.0	AnAge	1.33	AnAge	1.0	AnAge	2.09	AnAge	1.33	0.26794871794871794	30.0	Amniote LHD (Myhrvold 2015)	0.082	10.2	3693.8	COMBINE reported
+Plestiodon gilberti	20.0	Amniote								7.15	Amniote												
+Pleuronectes platessa	3850.0	AnAge	5612.19677734375	1038.0	AnAge	1095.0	AnAge			86307.71324257794	FishBase							50.0	AnAge build 15				
+Pluvialis apricaria	214.0	AnAge		730.0	AnAge	730.0	AnAge	30.7	Amniote	4.0	Amniote	1.0	Amniote	24.5	Amniote	4.0	0.11448598130841121	12.8	Amniote LHD (Myhrvold 2015)			1178.2258064516127	Bird et al. 2020
+Podarcis bocagei	4.11	Amniote								4.2	Amniote	2.0	Amniote	0.2	Amniote	8.4	0.048661800486618	3.0	Amniote LHD (Myhrvold 2015)				
+Podarcis cretensis	3.1	Amniote																					
+Podarcis erhardii	7.61	Amniote								3.25	Amniote	2.0	Amniote	0.52	Amniote	6.5	0.0683311432325887	3.0	Amniote LHD (Myhrvold 2015)				
+Podarcis filfolensis	6.61	Amniote								2.0	Amniote	1.4	Amniote	0.37	Amniote	2.8	0.05597579425113464	2.8	ReptTraits v1-2				
+Podarcis gaigeae	6.21	Amniote						59.5	Amniote	2.2	Amniote	1.9	Amniote	0.43	Amniote	4.18	0.06924315619967794	5.0	ReptTraits v1-2				
+Podarcis liolepis	4.94	Amniote						63.0	Amniote	2.8	Amniote	2.0	Amniote	0.26	Amniote	5.6	0.05263157894736842	3.0	Amniote LHD (Myhrvold 2015)				
+Podarcis melisellensis	5.57	Amniote						39.0	Amniote	4.75	Amniote	3.9	Amniote	0.38	Amniote	18.525	0.0682226211849192	3.0	Amniote LHD (Myhrvold 2015)				
+Podarcis muralis	5.41	AnAge						35.5	Amniote	5.4	Amniote	2.0	Amniote	0.34	Amniote	10.8	0.06284658040665435	10.0	Amniote LHD (Myhrvold 2015)				
+Podarcis pityusensis	5.76	Amniote						61.0	Amniote	4.0	Amniote	1.0	Amniote	0.52	Amniote	4.0	0.09027777777777779	3.0	Amniote LHD (Myhrvold 2015)				
+Podarcis siculus	6.935	Amniote						45.0	Amniote	5.0	Amniote	3.9	Amniote	0.3	Amniote	19.5	0.043258832011535686	3.0	Amniote LHD (Myhrvold 2015)				
+Podarcis tiliguerta	5.41	Amniote						35.5	Amniote	5.4	Amniote	2.0	Amniote	0.34	Amniote	10.8	0.06284658040665435	10.0	Amniote LHD (Myhrvold 2015)				
+Podarcis vaucheri								63.0	Amniote	2.8	Amniote	2.0	Amniote	0.32	Amniote	5.6		3.0	Amniote LHD (Myhrvold 2015)				
+Podargus strigoides	349.0	AnAge								1.89	Amniote			25.0	Amniote		0.07163323782234957	17.9	AnAge build 15				
+Podocnemis expansa	25800.0	AnAge								91.5	Amniote	1.0	Amniote	27.9	Amniote	91.5	0.0010813953488372093	50.0	Amniote LHD (Myhrvold 2015)				
+Poecile atricapillus	10.4	AnAge		180.0	AnAge	180.0	AnAge	12.0	AnAge	7.0	AnAge	1.0	AnAge	1.0	AnAge	7.0	0.09615384615384615	12.41666667	Amniote LHD (Myhrvold 2015)	0.252	10.3	702.4038461538461	Bird et al. 2020
+Poecilia formosa			4.4060845375061035																				
+Pollachius pollachius	9955.0	AnAge	6352.03125	1095.75	FishBase	730.5	FishBase											8.0	AnAge build 15				
+Polymixia																							
+Polymixia lowei			87.88372039794922																				
+Pongo abelii	53408.29	Amniote		2936.81	Amniote	2555.0	Amniote	259.42	Amniote	1.14	Amniote	0.22	Amniote	1671.93	Amniote	0.25079999999999997	0.031304690713745004	60.0	Amniote LHD (Myhrvold 2015)			9125.0	COMBINE reported
+Pontinus rathbuni			148.56300354003906																				
+Porphyrio hochstetteri	2472.75	Amniote		363.468	Amniote			28.0	Amniote	2.0	Amniote	1.5	Amniote	93.0	Amniote	3.0	0.03760994843797392						
+Pristipomoides typus	1210.0	AnAge	1003.5533447265625							1275210.4186517922	FishBase							11.0	AnAge build 15				
+Protomyctophum bolini			1.554572582244873																				
+Protomyctophum parallelum			0.632095992565155																				
+Pseudopipra pipra																							
+Pseudorasbora parva			5.822233200073242	365.25	FishBase	365.25	FishBase			858.6366860256401	FishBase							5.0	FishBase				
+Pseudorca crassidens	748000.0	AnAge		3468.0	AnAge	6756.0	AnAge	451.0	AnAge	1.0	AnAge	0.1	AnAge			0.1		62.5	Amniote LHD (Myhrvold 2015)			7242.608	COMBINE reported
+Puma concolor	63000.0	AnAge		912.0	AnAge	912.0	AnAge	92.0	AnAge	2.5	AnAge	0.45	AnAge	400.0	AnAge	1.125	0.006349206349206349	23.8	Amniote LHD (Myhrvold 2015)	49.326	37200.0	2693.79	COMBINE reported
+Pungitius pungitius			1.0927613973617554	547.0	AnAge	547.0	AnAge			331.0708291041455	FishBase							5.0	AnAge build 15				
+Quiscalus major	152.6	AnAge						13.0	AnAge	4.0	AnAge	1.0	AnAge	6.64	AnAge	4.0	0.04351245085190039	13.91666667	Amniote LHD (Myhrvold 2015)				
+Raja brachyura	7865.0	AnAge	4169.46044921875	2009.0	AnAge	3469.875	FishBase			90.0	AnAge							8.0	AnAge build 15				
+Rallus aquaticus	111.5	AnAge		365.0	AnAge	365.0	AnAge	20.5	Amniote	8.5	Amniote	2.0	Amniote	8.0	Amniote	17.0	0.07174887892376682	8.916666667	Amniote LHD (Myhrvold 2015)				
+Rallus limicola	84.1	Amniote						19.0	Amniote	8.5	Amniote			10.5	Amniote		0.12485136741973842					777.1276595744681	Bird et al. 2020
+Rana temporaria				1095.0	AnAge	1095.0	AnAge			2585.0	AnAge												
+Rangifer tarandus	101250.0	AnAge		662.0	AnAge	680.0	AnAge	228.0	AnAge	1.0	AnAge	1.0	AnAge	6500.0	AnAge	1.0	0.06419753086419754			119.66	85000.0	1825.0	COMBINE reported
+Reithrodontomys megalotis	11.0	AnAge		107.0	AnAge	80.0	AnAge	23.0	AnAge	3.3	AnAge	4.5	AnAge	1.33	AnAge	14.85	0.12090909090909091	3.575	Amniote LHD (Myhrvold 2015)	0.13	9.0	202.795	COMBINE reported
+Rhamphochromis																							
+Rhea pennata	21500.0	Amniote						38.5	Amniote	16.69983949	Amniote	1.0	Amniote	386.6	Amniote	16.69983949	0.01798139534883721						
+Rhinatrema bivittatum																							
+Rhineura floridana										2.0	Amniote												
+Rhinichthys osculus			2.424233913421631																				
+Rhinolophus affinis	13.7	Amniote								0.99	Amniote	2.0	Amniote			1.98							
+Rhinolophus ferrumequinum	22.875	AnAge		730.0	AnAge	730.0	AnAge	80.0	AnAge	1.0	AnAge	1.0	AnAge	5.8	AnAge	1.0	0.253551912568306	30.5	Amniote LHD (Myhrvold 2015)			3285.0	COMBINE reported
+Rhinolophus hipposideros	4.6	AnAge		500.0	AnAge	471.0	AnAge	67.0	AnAge	1.0	AnAge	1.0	AnAge	2.1	AnAge	1.0	0.4565217391304348	21.2	Amniote LHD (Myhrvold 2015)			2589.763	COMBINE reported
+Rhinolophus perniger																							
+Rhinolophus trifoliatus	15.16	Amniote		365.25	Amniote	365.25	Amniote			1.0	Amniote			3.5	Amniote		0.23087071240105542						
+Rhinolophus yonghoiseni																							
+Rhinopoma microphyllum	28.02	Amniote		689.7	Amniote	730.5	Amniote	120.435	Amniote	1.0	Amniote	1.0	Amniote	4.99	Amniote	1.0	0.1780870806566738						
+Rhynchonycteris naso	4.14	Amniote		547.5	Amniote					0.99	Amniote	2.0	Amniote	0.98	Amniote	1.98	0.23671497584541065						
+Rissa tridactyla	317.0	AnAge		1460.0	AnAge	1460.0	AnAge	27.0	AnAge	2.0	AnAge	1.0	AnAge	36.0	AnAge	2.0	0.11356466876971609	28.5	Amniote LHD (Myhrvold 2015)			3244.2794117647054	Bird et al. 2020
+Romanogobio albipinnatus			4.621645927429199	730.5	FishBase	730.5	FishBase											5.0	FishBase				
+Rutilus rutilus	1012.0	AnAge	478.477294921875	1095.0	AnAge	730.0	AnAge			26076.809620810596	FishBase							14.0	AnAge build 15				
+Saccopteryx bilineata	7.9	AnAge		365.0	AnAge					1.0	AnAge	1.0	AnAge	3.49	AnAge	1.0	0.4417721518987342	6.0	Amniote LHD (Myhrvold 2015)	0.081	7.8	894.25	COMBINE reported
+Saccopteryx leptura																							
+Saimiri boliviensis	615.0	AnAge		1091.0	AnAge	1826.0	AnAge	158.0	AnAge	1.0	AnAge	1.07	Amniote	107.5	Amniote	1.07	0.17479674796747968	30.3	Amniote LHD (Myhrvold 2015)				
+Salarias fasciatus			7.025562763214111																				
+Salminus brasiliensis			7884.564453125	1095.75	FishBase	730.5	FishBase			458531.1047453597	FishBase							9.0	FishBase				
+Sander lucioperca	11000.0	AnAge	5287.435546875	1338.0	AnAge	1338.0	AnAge			264166.72391535324	FishBase												
+Sarcoramphus papa	3405.0	AnAge						57.0	AnAge	1.0	Amniote	1.0	Amniote	195.0	Amniote	1.0	0.05726872246696035	40.0	Amniote LHD (Myhrvold 2015)				
+Sardina pilchardus			89.35107421875	730.0	AnAge	730.0	AnAge			32202.45254542849	FishBase							15.0	AnAge build 15				
+Sardinops sagax	267.3	AnAge	358.9640808105469	821.0	AnAge	821.0	AnAge			32686.00388361783	FishBase							25.0	AnAge build 15				
+Scardinius erythrophthalmus	1153.35	AnAge	961.4766845703125	1460.0	AnAge	1095.0	AnAge			11304.026404152652	FishBase												
+Scatophagus argus			663.7545776367188	365.25	FishBase	365.25	FishBase			463083.0198733268	FishBase												
+Sceloporus occidentalis	10.405	Amniote						44.0	Amniote	7.55	Amniote	2.5	Amniote	0.62	Amniote	18.875	0.05958673714560308	7.0	ReptTraits v1-2				
+Sciurus carolinensis	533.0	AnAge		343.0	AnAge	401.0	AnAge	44.0	AnAge	4.0	AnAge	2.0	AnAge	15.0	AnAge	8.0	0.028142589118198873	24.0	Amniote LHD (Myhrvold 2015)	2.062	440.0	2778.38	COMBINE reported
+Scleropages formosus			1336.7064208984375	1278.375	FishBase	1278.375	FishBase			25.476205269238843	FishBase												
+Scomber colias			417.6710510253906	346.98748779296875	FishBase	388.9912414550781	FishBase			142951.78382937374	FishBase							7.0	FishBase POPCHAR (tmax)				
+Scomber japonicus	1595.0	AnAge	686.9727783203125	821.0	AnAge	821.0	AnAge			325059.3048108088	FishBase							18.0	AnAge build 15				
+Scomber scombrus	1870.0	AnAge	727.90380859375	784.0	AnAge	784.0	AnAge			378153.40802378074	FishBase							17.0	AnAge build 15				
+Scophthalmus maximus	13750.0	AnAge	7768.03466796875	1460.0	AnAge	1460.0	AnAge			8660254.037844386	FishBase							26.0	AnAge build 15				
+Scyliorhinus canicula	726.0	AnAge	994.1990966796875	2791.0	AnAge	1642.0	AnAge			45.5	AnAge							12.0	AnAge build 15				
+Sebastes entomelas			879.8592529296875	1826.25	FishBase	1826.25	FishBase			356.4154878789641	FishBase							60.0	AnAge build 15				
+Sebastes fasciatus			484.6479797363281	2008.875	FishBase	2008.875	FishBase											75.0	Sudmant lab rockfish table				
+Sebastes paucispinis	5296.5	AnAge	3186.86572265625	1460.0	AnAge	1460.0	AnAge			663113.0388932172	FishBase							50.0	AnAge build 15				
+Selasphorus sasin	3.0	AnAge		730.0	AnAge	730.0	AnAge	16.0	AnAge	2.0	AnAge	2.0	AnAge	0.29	AnAge	4.0	0.09666666666666666	5.916666667	Amniote LHD (Myhrvold 2015)	0.06853	3.7		
+Semicossyphus pulcher																		53.0	AnAge build 15				
+Setophaga petechia	9.8	AnAge		365.0	AnAge	365.0	AnAge	12.0	AnAge	3.0	AnAge	1.0	AnAge	1.32	AnAge	3.0	0.1346938775510204	10.9	Amniote LHD (Myhrvold 2015)			830.1136363636365	Bird et al. 2020
+Silurus aristotelis			160.9051971435547	913.125	FishBase	913.125	FishBase			2683.281572999748	FishBase							10.0	FishBase				
+Siphateles bicolor			355.9634704589844																				
+Solea solea	1650.0	AnAge	1752.201171875	1460.0	AnAge	1460.0	AnAge			122474.48713915891	FishBase							27.0	AnAge build 15				
+Somateria mollissima	2130.0	AnAge		730.0	AnAge	730.0	AnAge	28.0	AnAge	4.0	AnAge	1.0	AnAge	76.4	AnAge	4.0	0.03586854460093897	37.8	Amniote LHD (Myhrvold 2015)			3540.1153846153843	Bird et al. 2020
+Sorex araneus	9.0	AnAge		198.0	AnAge	335.0	AnAge	21.0	AnAge	6.0	AnAge	1.9	AnAge	0.44	AnAge	11.399999999999999	0.04888888888888889	3.2	Amniote LHD (Myhrvold 2015)	0.348	8.4	524.782	COMBINE reported
+Sorex ornatus	5.6	AnAge		365.0	AnAge			21.0	AnAge	5.0	AnAge	1.0	AnAge	0.5	AnAge	5.0	0.08928571428571429	1.5	Amniote LHD (Myhrvold 2015)	0.292	9.7	424.014	COMBINE reported
+Sparus aurata	9460.0	AnAge	1307.4010009765625	913.125	FishBase	547.875	FishBase											11.0	AnAge build 15				
+Spea bombifrons																							
+Spea hammondii																							
+Spermophilus citellus	217.0	AnAge		314.0	AnAge	314.0	AnAge	27.0	AnAge	6.0	AnAge	1.3	AnAge			7.800000000000001		6.7	Amniote LHD (Myhrvold 2015)	1.272	240.0	953.164	COMBINE reported
+Sphaeramia orbicularis			7.1450934410095215							8448.076704197234	FishBase												
+Spheniscus humboldti	4379.0	AnAge		1096.0	AnAge	1096.0	AnAge	41.5	Amniote	2.0	Amniote	1.0	Amniote	114.0	Amniote	2.0	0.02603334094542133						
+Spinachia spinachia			30.610980987548828	365.25	FishBase	365.25	FishBase																
+Sprattus sprattus			15.43022632598877	730.0	AnAge	730.0	AnAge			8944.27190999916	FishBase							6.0	AnAge build 15				
+Squalius cephalus			1373.0335693359375	1369.6875	FishBase	1004.4375	FishBase			16160.853752489977	FishBase							22.0	FishBase				
+Stegostoma tigrinum			96982.21875																				
+Stenella coeruleoalba	112500.0	AnAge		2834.0	AnAge	3025.0	AnAge	350.0	AnAge	1.5	AnAge	0.3	AnAge	10000.0	AnAge	0.44999999999999996	0.08888888888888889	57.5	Amniote LHD (Myhrvold 2015)			7926.625	COMBINE reported
+Sterna hirundo	120.0	AnAge		1095.0	AnAge	1095.0	AnAge	24.0	AnAge	2.5	AnAge	1.0	AnAge	1.25	AnAge	2.5	0.010416666666666666	33.0	Amniote LHD (Myhrvold 2015)			4124.004545454546	Bird et al. 2020
+Sternotherus odoratus	137.9	AnAge		1277.0	AnAge	1277.0	AnAge	62.0	Amniote	3.025	Amniote	3.5	Amniote	3.35	Amniote	10.5875	0.024292965917331398	54.90833333	Amniote LHD (Myhrvold 2015)				
+Streptopelia decaocto	157.4	AnAge		365.0	AnAge	365.0	AnAge	15.0	AnAge	2.0	AnAge	4.5	AnAge	9.4	Amniote	9.0	0.05972045743329098	17.9	Amniote LHD (Myhrvold 2015)			913.125	Bird et al. 2020
+Streptopelia turtur	132.0	AnAge		365.0	AnAge	365.0	AnAge	13.5	Amniote	2.0	Amniote	2.5	Amniote	8.2	Amniote	5.0	0.06212121212121212	13.2	Amniote LHD (Myhrvold 2015)	1.138	154.0	730.5	Bird et al. 2020
+Strix aluco	520.0	AnAge		365.0	AnAge	365.0	AnAge	29.7	Amniote	3.1	Amniote	1.0	Amniote	28.0	Amniote	3.1	0.05384615384615385	22.41666667	Amniote LHD (Myhrvold 2015)			1587.4326923076922	Bird et al. 2020
+Strix occidentalis	588.7	AnAge		365.0	AnAge	365.0	AnAge	30.0	AnAge	2.0	AnAge	1.0	Amniote	47.0	Amniote	2.0	0.07983692882622727			2.675	571.0	2287.618421052632	Bird et al. 2020
+Struthio camelus	111000.0	AnAge		1000.0	AnAge			45.0	Amniote	8.666666667	Amniote	1.25	Amniote	1500.0	Amniote	10.83333333375	0.013513513513513514	50.0	Amniote LHD (Myhrvold 2015)	69.6339	100000.0		
+Sylvia atricapilla	16.7	AnAge		365.0	AnAge	365.0	AnAge	11.0	Amniote	4.5	Amniote	2.0	Amniote	1.39	Amniote	9.0	0.08323353293413173	13.83333333	Amniote LHD (Myhrvold 2015)			629.7413793103448	Bird et al. 2020
+Sylvilagus floridanus	1150.0	AnAge		123.0	AnAge			30.0	AnAge	5.0	AnAge	3.9	AnAge	40.0	AnAge	19.5	0.034782608695652174	9.8	Amniote LHD (Myhrvold 2015)			1107.051	COMBINE reported
+Symphalangus syndactylus	10900.0	AnAge		2190.0	AnAge	2190.0	AnAge	231.0	AnAge	1.0	AnAge	0.4	AnAge	517.0	AnAge	0.4	0.04743119266055046	43.0	Amniote LHD (Myhrvold 2015)			4745.0	COMBINE reported
+Symphodus melops			138.608642578125	912.0	AnAge	912.0	AnAge											9.0	AnAge build 15				
+Symphorus nematophorus			7161.78857421875																				
+Symphurus diomedeanus			32.961891174316406																				
+Synchiropus picturatus			0.9077202081680298																				
+Syngnathus acus			18.583415985107422							155.96439580955848	FishBase												
+Syngnathus typhle			6.00469970703125	365.25	FishBase	365.25	FishBase			158.11388300841898	FishBase												
+Tachyglossus aculeatus	3500.0	AnAge		548.0	AnAge	548.0	AnAge	22.0	AnAge	1.0	AnAge	0.58	Amniote	0.379	AnAge	0.58	0.00010828571428571429	50.0	Amniote LHD (Myhrvold 2015)	2.327	2909.0	5687.02	COMBINE reported
+Tadarida brasiliensis	12.5	AnAge		273.0	AnAge	547.0	AnAge	78.0	AnAge	1.0	AnAge	1.0	AnAge	2.8	AnAge	1.0	0.22399999999999998	15.0	Amniote LHD (Myhrvold 2015)	0.117	13.3	1821.513	COMBINE reported
+Taeniopygia guttata	12.0	AnAge		60.0	AnAge	60.0	AnAge	14.15	Amniote	4.5	Amniote	2.0	Amniote	0.58	Amniote	9.0	0.04833333333333333	14.5	Amniote LHD (Myhrvold 2015)				
+Takifugu rubripes			1785.04541015625															9.0	FishBase POPCHAR (tmax)				
+Talpa europaea	92.5	AnAge		182.0	AnAge	182.0	AnAge	28.0	AnAge	3.0	AnAge	1.1	AnAge	3.25	AnAge	3.3000000000000003	0.03513513513513514					1000.1	COMBINE reported
+Tapirus indicus	296250.0	Amniote		1132.72	Amniote	1095.0	Amniote	392.0	Amniote	1.0	Amniote	0.5	Amniote	6848.35	Amniote	0.5	0.02311679324894515	36.5	Amniote LHD (Myhrvold 2015)			4015.0	COMBINE reported
+Taurulus bubalis			94.366455078125																				
+Tautogolabrus adspersus	550.0	AnAge	301.58392333984375	365.0	AnAge	365.0	AnAge											6.0	AnAge build 15				
+Telmatherina bonti			1.7535693645477295																				
+Tetrao urogallus	2950.0	AnAge		1095.0	AnAge	1095.0	AnAge	25.0	Amniote	8.0	Amniote	1.0	Amniote	38.0	Amniote	8.0	0.01288135593220339	18.0	Amniote LHD (Myhrvold 2015)	11.816	4010.0	1582.75	Bird et al. 2020
+Thalassophryne amazonica			2.824333667755127																				
+Thamnophis sirtalis	150.0	AnAge		730.0	AnAge	730.0	AnAge	100.0	AnAge	12.6	Amniote	1.0	Amniote			12.6		20.0	Amniote LHD (Myhrvold 2015)				
+Theristicus caerulescens	1500.0	AnAge								2.7	Amniote												
+Theropithecus gelada	16200.0	AnAge		1391.0	AnAge	2190.0	AnAge	168.0	AnAge	1.0	AnAge	0.5	AnAge	464.0	AnAge	0.5	0.028641975308641977	36.0	Amniote LHD (Myhrvold 2015)			4456.19	COMBINE reported
+Thomomys bottae	115.5	AnAge		319.0	AnAge	319.0	AnAge	19.0	AnAge	5.5	AnAge	1.0	AnAge	3.3	AnAge	5.5	0.02857142857142857	6.1	Amniote LHD (Myhrvold 2015)	0.67	143.0	625.793	COMBINE reported
+Thunnus albacares			92479.9453125	730.5	FishBase	1095.75	FishBase			2500000.0	FishBase							9.0	AnAge build 15				
+Thunnus maccoyii	143000.0	AnAge	88853.6171875	3102.0	AnAge	3102.0	AnAge			14491376.746189438	FishBase							20.0	AnAge build 15				
+Thunnus thynnus	376200.0	AnAge	411714.3125	1368.0	AnAge	1368.0	AnAge			5641276.451300716	FishBase							15.0	AnAge build 15				
+Thymallus thymallus			612.6215209960938	1095.75	FishBase	913.125	FishBase			3596.4531165178732	FishBase							14.0	FishBase				
+Tiliqua scincoides	493.0	AnAge								10.0	AnAge	0.7	Amniote	14.0	AnAge	7.0	0.028397565922920892	30.0	Amniote LHD (Myhrvold 2015)	0.2127	493.0		
+Toxotes jaculatrix			131.72293090820312							61637.36250035363	FishBase												
+Trachurus trachurus			704.6145629882812	1278.375	FishBase	1278.375	FishBase			96943.2823871773	FishBase							11.0	FishBase POPCHAR (tmax)				
+Trematomus bernacchii			141.93470764160156	2007.0	AnAge	1277.0	AnAge			1917.4483965989707	FishBase							10.0	AnAge build 15				
+Trichechus inunguis	480000.0	AnAge		1096.0	AnAge	1096.0	AnAge	328.0	AnAge	1.0	AnAge	0.5	AnAge	12500.0	AnAge	0.5	0.026041666666666668	40.175	Amniote LHD (Myhrvold 2015)	55.015	167594.0	7300.0	COMBINE reported
+Trichomycterus rosablanca			4.231863021850586																				
+Trichosurus vulpecula	2395.0	AnAge		315.0	AnAge	730.0	AnAge	17.0	AnAge	1.0	AnAge	1.5	AnAge	0.279	AnAge	1.5	0.00011649269311064719	15.9	Amniote LHD (Myhrvold 2015)	3.8	1993.5	2008.23	COMBINE reported
+Trogon surrucura	73.65	Amniote																					
+Urocitellus parryii																		2.57	COMBINE v1 (reported)				
+Vanellus vanellus	218.5	AnAge		730.0	AnAge	730.0	AnAge	24.0	AnAge	4.0	AnAge	1.0	Amniote	17.4	Amniote	4.0	0.07963386727688787	24.5	Amniote LHD (Myhrvold 2015)			2104.5357142857147	Bird et al. 2020
+Vimba vimba			431.0086669921875	1278.375	FishBase	1278.375	FishBase			50369.79288149788	FishBase							15.0	FishBase				
+Vipera berus	279.0	AnAge						730.0	AnAge	10.5	Amniote							19.0	Amniote LHD (Myhrvold 2015)				
+Vipera ursinii	180.5	Amniote						730.48	Amniote	10.0	Amniote							19.0	Amniote LHD (Myhrvold 2015)				
+Vulpes vulpes	4131.7	AnAge		304.0	AnAge	304.0	AnAge	52.0	AnAge	5.0	AnAge	1.0	AnAge	100.0	AnAge	5.0	0.024203112520270107	21.3	Amniote LHD (Myhrvold 2015)	13.731	4580.3	2105.397	COMBINE reported
+Willisornis vidua	18.275	Amniote																					
+Xenopus petersii																							
+Zalophus californianus	180000.0	AnAge		1095.0	AnAge	1826.0	AnAge	259.0	AnAge	1.2	AnAge	0.5	AnAge	7000.0	AnAge	0.6	0.03888888888888889					5306.692	COMBINE reported
+Zeus faber	4400.0	AnAge	2474.652587890625	1277.0	AnAge	1277.0	AnAge											12.0	AnAge build 15				
+Zingel zingel			400.9430236816406																				
+Zonotrichia albicollis	21.1	AnAge		365.0	AnAge	365.0	AnAge	13.0	AnAge	4.0	AnAge	1.5	AnAge	2.8	AnAge	6.0	0.13270142180094785	14.91666667	Amniote LHD (Myhrvold 2015)	0.278	20.2	589.1129032258065	Bird et al. 2020
+Zootoca vivipara	4.335	Amniote		1034.62	Amniote	684.675	Amniote			6.0	Amniote	1.0	Amniote	0.08	Amniote	6.0	0.01845444059976932	4.991666667	Amniote LHD (Myhrvold 2015)				
+Zosterops lateralis	12.7	AnAge		365.0	AnAge	365.0	AnAge	11.5	Amniote	3.15	Amniote	2.5	Amniote	1.305	Amniote	7.875	0.10275590551181102	8.166666667	Amniote LHD (Myhrvold 2015)				

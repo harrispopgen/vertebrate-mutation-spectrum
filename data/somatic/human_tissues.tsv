@@ -1,0 +1,12 @@
+sample	dataset	division_source_row	divisions_per_year	n_snv	n_long_boundary	n_cpg_ct
+coloniccryptM	Abascal	colorectal	73.0	4967	42	1035
+coloniccryptS	Abascal	colorectal	73.0	7355	75	1384
+colon	Moore	colorectal	73.0	45851	344	14629
+colon_lower	Moore	colorectal	73.0	41772	391	10703
+small_bowel	Moore	small intestine adenoca	36.0	50795	271	17710
+oesophagus	Moore	esophageal squamous	17.4	9969	27	793
+grans	Abascal	hematopoietic (AML/CLL)	12.0	6439	22	850
+skin	Moore	epidermal basal (BCC)	7.6	2305	13	274
+pancreas	Moore	pancreatic ductal	1.0	15159	56	2445
+neuronsFC	Abascal	neural stem (GBM)	0.0	9189	19	886
+neuronsFC-AD	Abascal	neural stem (GBM)	0.0	2709	7	224

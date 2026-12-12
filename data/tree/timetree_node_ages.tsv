@@ -1,0 +1,565 @@
+tip_a	tip_b	n_tips	timetree_median	n_pairs	spread	age	up
+Apodemus sylvaticus	Lampetra fluviatilis	533	562.839635	3	0.0	562.839635	0
+Apodemus sylvaticus	Hypanus sabinus	531	463.242461	3	0.0	463.242461	0
+Apodemus sylvaticus	Cyprinella venusta	515	435.125626	3	0.0	435.125626	0
+Apodemus sylvaticus	Aquarana catesbeiana	340	352.081919	3	0.0	352.081919	0
+Apodemus sylvaticus	Erithacus rubecula	325	318.824878	3	0.0	318.824878	0
+Apodemus sylvaticus	Tachyglossus aculeatus	134	181.191918	2	0.0	181.191918	0
+Apodemus sylvaticus	Trichosurus vulpecula	132	159.158183	3	0.0	159.158183	0
+Apodemus sylvaticus	Trichechus inunguis	129	96.972323	3	0.0	96.972323	0
+Apodemus sylvaticus	Cervus elaphus	123	89.48067	3	0.0	89.48067	0
+Apodemus sylvaticus	Chlorocebus sabaeus	43	83.513956	3	0.0	83.513956	0
+Apodemus sylvaticus	Lepus timidus	24	75.431957	3	0.0	75.431957	0
+Apodemus sylvaticus	Marmota flaviventris	21	68.734388	3	0.0	68.734388	0
+Apodemus sylvaticus	Erethizon dorsatum	16	70.895826	3	0.0		0
+Apodemus sylvaticus	Perognathus longimembris	13	66.284397	3	0.0	66.284397	0
+Apodemus sylvaticus	Jaculus jaculus	9	53.493179	1	0.0	53.493179	0
+Apodemus sylvaticus	Peromyscus maniculatus	8	26.935891	2	0.0	26.935891	0
+Apodemus sylvaticus	Arvicanthis niloticus	2	10.67521	1	0.0	10.67521	0
+Peromyscus maniculatus	Microtus pennsylvanicus	6	18.75194	2	0.0	18.75194	0
+Peromyscus maniculatus	Reithrodontomys megalotis	2	11.928259	1	0.0	11.928259	0
+Microtus pennsylvanicus	Chionomys nivalis	4	2.52	1	0.0	2.52	0
+Microtus pennsylvanicus	Arvicola amphibius	3	2.977925	1	0.0		0
+Microtus pennsylvanicus	Microtus californicus	2	5.99012	1	0.0		0
+Perognathus longimembris	Castor canadensis	4	61.805552	1	0.0	61.805552	0
+Perognathus longimembris	Thomomys bottae	3		0			0
+Perognathus longimembris	Dipodomys merriami	2	26.296527	1	0.0	26.296527	0
+Erethizon dorsatum	Ctenodactylus gundi	3	54.443853	1	0.0	54.443853	0
+Erethizon dorsatum	Heterocephalus glaber	2	41.662178	1	0.0	41.662178	0
+Marmota flaviventris	Sciurus carolinensis	5	32.794592	1	0.0	32.794592	0
+Marmota flaviventris	Callospermophilus lateralis	4	11.197129	1	0.0	11.197129	0
+Marmota flaviventris	Urocitellus parryii	3	10.828885	1	0.0	10.828885	0
+Urocitellus parryii	Spermophilus citellus	2	9.035191	1	0.0	9.035191	0
+Lepus timidus	Ochotona princeps	3	50.412629	1	0.0	50.412629	0
+Lepus timidus	Sylvilagus floridanus	2	18.475939	1	0.0	18.475939	0
+Chlorocebus sabaeus	Cynocephalus volans	19	72.845288	1	0.0	72.845288	0
+Chlorocebus sabaeus	Microcebus murinus	18	71.648408	3	0.0	71.648408	0
+Chlorocebus sabaeus	Callithrix jacchus	15	42.430098	3	0.0	42.430098	0
+Chlorocebus sabaeus	Homo sapiens	12	28.897944	3	0.0	28.897944	0
+Chlorocebus sabaeus	Theropithecus gelada	4	12.630683	1	0.0	12.630683	0
+Theropithecus gelada	Macaca nemestrina	3	10.954342	1	0.0	10.954342	0
+Macaca nemestrina	Macaca mulatta	2	4.812846	1	0.0	4.812846	0
+Homo sapiens	Symphalangus syndactylus	8	19.596044	2	0.0	19.596044	0
+Homo sapiens	Pongo abelii	6	15.634042	1	0.0	15.634042	0
+Homo sapiens	Gorilla beringei	5	8.718142	2	0.0	8.718142	0
+Homo sapiens	Pan troglodytes	3	6.452843	1	0.0	6.452843	0
+Pan troglodytes	Pan paniscus	2	2.558	1	0.0	2.558	0
+Gorilla beringei	Gorilla gorilla	2	2.203018	1	0.0	2.203018	0
+Symphalangus syndactylus	Nomascus leucogenys	2	8.694137	1	0.0	8.694137	0
+Callithrix jacchus	Saimiri boliviensis	3	18.972985	1	0.0	18.972985	0
+Callithrix jacchus	Aotus nancymaae	2	18.1468	1	0.0	18.1468	0
+Microcebus murinus	Nycticebus coucang	3	57.648169	1	0.0	57.648169	0
+Microcebus murinus	Lemur catta	2	35.468719	1	0.0	35.468719	0
+Cervus elaphus	Sorex araneus	80	82.129527	3	0.0	82.129527	0
+Cervus elaphus	Mustela nivalis	77	75.954213	3	0.0	75.954213	0
+Cervus elaphus	Myotis nattereri	63	79.302428	3	0.0		0
+Cervus elaphus	Equus caballus	27	75.954213	3	0.0		0
+Cervus elaphus	Camelus dromedarius	25	63.165908	1	0.0	63.165908	0
+Cervus elaphus	Globicephala melas	24	56.762216	3	0.0	56.762216	0
+Cervus elaphus	Capra hircus	7	23.595557	3	0.0	23.595557	0
+Cervus elaphus	Odocoileus hemionus	4	12.851516	2	0.0	12.851516	0
+Cervus elaphus	Muntiacus reevesi	2	10.079549	1	0.0	10.079549	0
+Odocoileus hemionus	Rangifer tarandus	2	8.059625	1	0.0	8.059625	0
+Capra hircus	Bos indicus	3	24.110162	2	0.0		0
+Capra hircus	Ovis aries	2	8.565544	1	0.0	8.565544	0
+Bos indicus	Bos indicus	1	11.948446	1	0.0	11.948446	2
+Globicephala melas	Hippopotamus amphibius	17	53.006868	1	0.0	53.006868	0
+Globicephala melas	Balaenoptera acutorostrata	16	33.547709	3	0.0	33.547709	0
+Globicephala melas	Mesoplodon mirus	12	32.71618	1	0.0	32.71618	2
+Globicephala melas	Mesoplodon mirus	12	32.040081	3	0.0	32.040081	0
+Globicephala melas	Phocoena phocoena	9	17.594819	1	0.0	17.594819	0
+Globicephala melas	Orcinus orca	8	7.103778	1	0.0	7.103778	0
+Globicephala melas	Leucopleurus acutus	7	7.776216	3	0.03606		0
+Globicephala melas	Grampus griseus	3	4.601643	1	0.0	4.601643	0
+Globicephala melas	Pseudorca crassidens	2	4.627108	1	0.0		0
+Leucopleurus acutus	Lagenorhynchus albirostris	4	6.185696	1	0.0	6.185696	0
+Leucopleurus acutus	Stenella coeruleoalba	3	7.812276	1	0.0		0
+Stenella coeruleoalba	Delphinus delphis	2	4.138625	1	0.0	4.138625	3
+Stenella coeruleoalba	Delphinus delphis	2	4.138625	1	0.0		0
+Mesoplodon mirus	Hyperoodon ampullatus	3	13.13124	1	0.0	13.13124	0
+Mesoplodon mirus	Mesoplodon bidens	2	11.48	1	0.0	11.48	0
+Balaenoptera acutorostrata	Balaenoptera musculus	4	24.329341	1	0.0	24.329341	10
+Balaenoptera acutorostrata	Balaenoptera musculus	4	16.128001	1	0.0	16.128001	1
+Balaenoptera acutorostrata	Balaenoptera musculus	4	11.611229	2	3.783044	11.611229	0
+Balaenoptera acutorostrata	Balaenoptera physalus	2	13.502751	1	0.0		0
+Balaenoptera musculus	Balaenoptera borealis	2	9.287372	1	0.0	9.287372	0
+Equus caballus	Tapirus indicus	2	54.664049	1	0.0	54.664049	0
+Tapirus indicus	Tapirus indicus	1	47.390678	1	0.0	47.390678	3
+Myotis nattereri	Hipposideros larvatus	36	61.410278	3	0.0	61.410278	0
+Myotis nattereri	Artibeus intermedius	26	51.398664	3	0.0	51.398664	0
+Myotis nattereri	Molossus nigricans	18	45.609723	3	0.0	45.609723	0
+Myotis nattereri	Miniopterus schreibersii	14	44.865247	1	0.0	44.865247	0
+Myotis nattereri	Cnephaeus nilssonii	13	25.579058	3	0.0	25.579058	0
+Myotis nattereri	Myotis yumanensis	5	14.152878	1	0.0	14.152878	0
+Myotis nattereri	Myotis emarginatus	3		0			0
+Myotis nattereri	Myotis daubentonii	2	6.9	1	0.0	6.9	0
+Myotis yumanensis	Myotis mystacinus	2	14.152878	1	0.0		0
+Cnephaeus nilssonii	Plecotus auritus	8	26.514815	3	0.0		0
+Cnephaeus nilssonii	Pipistrellus pygmaeus	5	24.571496	1	0.0	24.571496	0
+Pipistrellus pygmaeus	Pipistrellus nathusii	4	14.135707	1	0.0	14.135707	0
+Pipistrellus pygmaeus	Nyctalus leisleri	3	13.25182	1	0.0	13.25182	0
+Pipistrellus pygmaeus	Pipistrellus pipistrellus	2	5.048912	1	0.0	5.048912	0
+Plecotus auritus	Antrozous pallidus	3	26.660333	1	0.0		0
+Plecotus auritus	Corynorhinus townsendii	2	23.66233	1	0.0	23.66233	0
+Molossus nigricans	Molossus alvarezi	4	23.342162	1	0.0	23.342162	0
+Molossus nigricans	Mops condylurus	3	23.342162	1	0.0		0
+Mops condylurus	Tadarida brasiliensis	2	22.07371	1	0.0	22.07371	0
+Artibeus intermedius	Rhynchonycteris naso	8	54.27021	3	0.0		0
+Artibeus intermedius	Desmodus rotundus	5	28.19604	1	0.0	28.19604	0
+Artibeus intermedius	Glossophaga mutica	4	19.0	1	0.0	19.0	0
+Artibeus intermedius	Phyllostomus discolor	3	23.593988	1	0.0		0
+Artibeus intermedius	Artibeus lituratus	2	0.846258	1	0.0	0.846258	0
+Rhynchonycteris naso	Saccopteryx leptura	3	19.807073	1	0.0	19.807073	0
+Saccopteryx leptura	Saccopteryx bilineata	2	8.811607	1	0.0	8.811607	0
+Hipposideros larvatus	Rhinopoma microphyllum	10	50.973161	1	0.0	50.973161	0
+Hipposideros larvatus	Rhinolophus ferrumequinum	9	40.831296	3	0.0	40.831296	0
+Hipposideros larvatus	Aselliscus stoliczkanus	3	26.470157	1	0.0	26.470157	0
+Hipposideros larvatus	Doryrhina cyclops	2	28.308313	1	0.0		0
+Rhinolophus ferrumequinum	Rhinolophus affinis	6	14.268606	1	0.0	14.268606	0
+Rhinolophus ferrumequinum	Rhinolophus yonghoiseni	5	15.172976	2	0.0		0
+Rhinolophus ferrumequinum	Rhinolophus hipposideros	2	23.647305	1	0.0		0
+Rhinolophus yonghoiseni	Rhinolophus perniger	3	10.23022	1	0.0	10.23022	0
+Rhinolophus perniger	Rhinolophus trifoliatus	2	4.16796	1	0.0	4.16796	0
+Mustela nivalis	Manis pentadactyla	14	74.086906	1	0.0	74.086906	0
+Mustela nivalis	Panthera pardus	13	53.662872	3	0.0	53.662872	0
+Mustela nivalis	Canis lupus	8	44.942455	3	0.0	44.942455	0
+Mustela nivalis	Halichoerus grypus	5	39.335905	2	0.0	39.335905	0
+Mustela nivalis	Neogale vison	2	8.887093	1	0.0	8.887093	0
+Halichoerus grypus	Zalophus californianus	3	24.59377	1	0.0	24.59377	0
+Zalophus californianus	Arctocephalus gazella	2	5.451775	1	0.0	5.451775	0
+Canis lupus	Vulpes vulpes	3	12.687853	1	0.0	12.687853	0
+Canis lupus	Lycaon pictus	2	4.302327	1	0.0	4.302327	0
+Panthera pardus	Puma concolor	5	13.803995	1	0.0	13.803995	0
+Panthera pardus	Neofelis nebulosa	4	9.287492	1	0.0	9.287492	0
+Panthera pardus	Panthera leo	3	3.425552	1	0.0	3.425552	0
+Panthera leo	Panthera onca	2	3.8432	1	0.0		0
+Sorex araneus	Talpa europaea	3	64.616842	1	0.0	64.616842	0
+Sorex araneus	Sorex ornatus	2	15.382951	1	0.0	15.382951	0
+Trichechus inunguis	Dasypus novemcinctus	6	90.59373	3	0.0	90.59373	0
+Trichechus inunguis	Heterohyrax brucei	5	63.786166	2	4.705044	63.786166	0
+Trichechus inunguis	Dugong dugon	2	35.392421	1	0.0	35.392421	0
+Heterohyrax brucei	Elephas maximus	3	61.433644	1	0.0	61.433644	0
+Elephas maximus	Loxodonta africana	2	9.126992	1	0.0	9.126992	0
+Dasypus novemcinctus	Dasypus novemcinctus	1	66.004983	1	0.0	66.004983	6
+Trichosurus vulpecula	Monodelphis domestica	3	73.806819	1	0.0	73.806819	0
+Trichosurus vulpecula	Dromiciops gliroides	2	57.43261	1	0.0	57.43261	0
+Tachyglossus aculeatus	Ornithorhynchus anatinus	2	47.079801	1	0.0	47.079801	0
+Erithacus rubecula	Pantherophis spiloides	191	280.684972	3	0.0	280.684972	0
+Erithacus rubecula	Podocnemis expansa	152	256.834836	3	0.0	256.834836	0
+Erithacus rubecula	Alligator mississippiensis	131	243.295582	2	0.0	243.295582	0
+Erithacus rubecula	Apteryx mantelli	129	107.555298	3	0.0	107.555298	0
+Erithacus rubecula	Tetrao urogallus	124	96.406696	3	0.0	96.406696	0
+Erithacus rubecula	Chlamydotis macqueenii	101	86.256016	1	0.0	86.256016	1
+Erithacus rubecula	Chlamydotis macqueenii	101	86.48943	3	0.0		0
+Erithacus rubecula	Numenius arquata	93	71.45934	3	0.0	71.45934	0
+Erithacus rubecula	Aquila chrysaetos	55	69.51524	3	0.0	69.51524	0
+Erithacus rubecula	Falco naumanni	40	67.321059	1	0.0	67.321059	1
+Erithacus rubecula	Falco naumanni	40	74.240996	3	0.0		0
+Erithacus rubecula	Lathamus discolor	39	72.470809	3	0.0		0
+Erithacus rubecula	Willisornis vidua	35	61.899818	1	0.0	61.899818	1
+Erithacus rubecula	Willisornis vidua	35	61.899818	3	0.0		0
+Erithacus rubecula	Cyanocitta cristata	33	35.077145	3	0.0	35.077145	0
+Erithacus rubecula	Sylvia atricapilla	25	35.077145	3	0.0		0
+Erithacus rubecula	Lonchura striata	21	35.077145	3	0.0		0
+Erithacus rubecula	Acridotheres tristis	3	35.077145	1	0.0		0
+Erithacus rubecula	Cinclus cinclus	2	31.56246	1	0.0	31.56246	0
+Lonchura striata	Melospiza melodia	18	12.247039	2	0.0	12.247039	0
+Lonchura striata	Taeniopygia guttata	2	9.7798	1	0.0	9.7798	0
+Melospiza melodia	Passer domesticus	16	12.247039	1	0.0		0
+Melospiza melodia	Motacilla alba	15	12.247039	1	0.0		0
+Melospiza melodia	Haemorhous mexicanus	14	12.247039	3	0.0		0
+Melospiza melodia	Setophaga petechia	11	12.247039	3	0.0		0
+Melospiza melodia	Zonotrichia albicollis	7	8.88278	1	0.0	8.88278	0
+Melospiza melodia	Ammospiza caudacuta	6	4.53	3	0.0	4.53	0
+Melospiza melodia	Passerculus sandwichensis	3	3.51	1	0.0	3.51	0
+Melospiza melodia	Melospiza georgiana	2	2.35048	1	0.0	2.35048	0
+Ammospiza caudacuta	Ammospiza maritima	3	1.66227	1	0.0	1.66227	0
+Ammospiza caudacuta	Ammospiza nelsoni	2		0			0
+Setophaga petechia	Quiscalus major	4	12.350362	2	0.0		0
+Setophaga petechia	Geothlypis trichas	2	6.657725	1	0.0	6.657725	0
+Quiscalus major	Agelaius tricolor	2	5.361717	1	0.0	5.361717	0
+Haemorhous mexicanus	Fringilla coelebs	3	19.145706	1	0.0		0
+Haemorhous mexicanus	Carpodacus erythrinus	2	13.56814	1	0.0		0
+Sylvia atricapilla	Poecile atricapillus	4	59.09153	1	0.0		0
+Sylvia atricapilla	Hirundo rustica	3	36.379007	1	0.0		0
+Sylvia atricapilla	Zosterops lateralis	2	20.449931	1	0.0	20.449931	0
+Sylvia atricapilla	Sylvia atricapilla	1	10.16974	1	0.0	10.16974	1
+Cyanocitta cristata	Corvus moneduloides	8	14.742432	2	0.0	14.742432	0
+Cyanocitta cristata	Cyanocorax yucatanicus	6	13.180833	1	0.0	13.180833	0
+Cyanocitta cristata	Aphelocoma californica	5	12.680286	2	0.0	12.680286	0
+Cyanocitta cristata	Cyanocitta stelleri	2	7.373098	1	0.0	7.373098	0
+Aphelocoma californica	Aphelocoma coerulescens	3	3.784187	1	0.0	3.784187	0
+Aphelocoma californica	Aphelocoma woodhouseii	2	0.737945	1	0.0	0.737945	0
+Corvus moneduloides	Coloeus monedula	2	10.689917	1	0.0	10.689917	0
+Willisornis vidua	Pseudopipra pipra	2	46.456974	1	0.0	46.456974	0
+Pseudopipra pipra	Pseudopipra pipra	1	9.4964	1	0.0	9.4964	8
+Lathamus discolor	Guaruba guarouba	4	23.926625	2	0.84745	23.926625	0
+Lathamus discolor	Lathamus discolor	1	23.5029	1	0.0	23.5029	5
+Guaruba guarouba	Amazona ochrocephala	3	24.572914	1	0.0		0
+Guaruba guarouba	Ara ararauna	2	11.89054	1	0.0	11.89054	0
+Falco naumanni	Falco naumanni	1	26.745716	1	0.0	26.745716	2
+Aquila chrysaetos	Melanerpes formicivorus	15	66.192248	3	0.0	66.192248	0
+Aquila chrysaetos	Strix aluco	11	66.192248	3	0.0		0
+Aquila chrysaetos	Sarcoramphus papa	8	71.145719	1	0.0		0
+Aquila chrysaetos	Gypaetus barbatus	7	42.766615	1	0.0	42.766615	0
+Aquila chrysaetos	Buteo regalis	6	18.016211	1	0.0	18.016211	0
+Buteo regalis	Morphnus guianensis	5	18.016211	1	0.0		0
+Buteo regalis	Astur gentilis	3	18.980477	1	0.0		0
+Buteo regalis	Buteo buteo	2	2.194509	1	0.0	2.194509	0
+Morphnus guianensis	Harpia harpyja	2		0			0
+Strix aluco	Athene noctua	3	45.393671	1	0.0	45.393671	0
+Strix aluco	Bubo scandiacus	2	30.355363	1	0.0	30.355363	0
+Melanerpes formicivorus	Colius striatus	4	70.678082	1	0.0		0
+Melanerpes formicivorus	Leptosomus discolor	3	68.840155	1	0.0		0
+Melanerpes formicivorus	Trogon surrucura	2	64.546521	1	0.0	64.546521	0
+Melanerpes formicivorus	Melanerpes formicivorus	1	44.042825	1	0.0	44.042825	15
+Melanerpes formicivorus	Melanerpes formicivorus	1	18.32343	1	0.0	18.32343	6
+Numenius arquata	Selasphorus sasin	38	68.150531	3	0.0	68.150531	0
+Numenius arquata	Opisthocomus hoazin	17	65.744838	1	0.0	65.744838	0
+Numenius arquata	Gallinula chloropus	16	67.921633	3	0.0		0
+Numenius arquata	Pluvialis apricaria	10	66.959809	3	0.0		0
+Numenius arquata	Sterna hirundo	7		0			0
+Sterna hirundo	Larus fuscus	6	38.963196	1	0.0	38.963196	1
+Sterna hirundo	Larus fuscus	6	14.838761	1	0.0	14.838761	0
+Larus fuscus	Rissa tridactyla	5	6.023019	1	0.0	6.023019	0
+Larus fuscus	Chroicocephalus ridibundus	4	4.929617	1	0.0	4.929617	0
+Larus fuscus	Larus michahellis	3		0			0
+Larus michahellis	Larus argentatus	2	0.01664	1	0.0	0.01664	0
+Pluvialis apricaria	Anarhynchus nivosus	3	43.806478	1	0.0	43.806478	0
+Anarhynchus nivosus	Vanellus vanellus	2	46.4556	1	0.0		0
+Gallinula chloropus	Grus grus	6	61.272748	3	0.0	61.272748	0
+Gallinula chloropus	Rallus aquaticus	4	30.365092	2	0.0	30.365092	0
+Gallinula chloropus	Laterallus jamaicensis	2	7.659373	1	0.0	7.659373	0
+Rallus aquaticus	Rallus limicola	2	11.255606	1	0.0	11.255606	0
+Grus grus	Grus americana	2	21.617458	1	0.0	21.617458	5
+Grus grus	Grus americana	2	3.648895	1	0.0	3.648895	0
+Selasphorus sasin	Phalacrocorax carbo	21	68.150531	3	0.0		0
+Selasphorus sasin	Caprimulgus europaeus	9	69.587009	1	0.0		0
+Selasphorus sasin	Podargus strigoides	8	69.587009	1	0.0		0
+Selasphorus sasin	Aegotheles albertisi	7	69.587009	1	0.0		0
+Selasphorus sasin	Apus apus	6	53.102762	2	0.0	53.102762	0
+Selasphorus sasin	Phaethornis superciliosus	4	21.873605	1	0.0	21.873605	0
+Selasphorus sasin	Heliangelus exortis	3	16.35463	1	0.0	16.35463	0
+Selasphorus sasin	Calypte anna	2	2.43656	1	0.0	2.43656	0
+Apus apus	Hemiprocne comata	2	39.042271	1	0.0	39.042271	0
+Phalacrocorax carbo	Phaethon aethereus	12	63.605158	1	0.0	63.605158	0
+Phalacrocorax carbo	Gavia stellata	11	69.204652	1	0.0		0
+Phalacrocorax carbo	Calonectris borealis	10	67.373991	2	0.0		0
+Phalacrocorax carbo	Ciconia maguari	8	63.650327	1	0.0		0
+Phalacrocorax carbo	Butorides virescens	7	60.386907	3	0.0	60.386907	0
+Phalacrocorax carbo	Morus bassanus	3	44.390562	1	0.0	44.390562	0
+Phalacrocorax carbo	Phalacrocorax aristotelis	2		0			0
+Butorides virescens	Platalea leucorodia	4	64.522937	2	0.0		0
+Butorides virescens	Pelecanus crispus	2	59.669801	1	0.0	59.669801	0
+Platalea leucorodia	Theristicus caerulescens	2	30.731753	1	0.0	30.731753	0
+Calonectris borealis	Spheniscus humboldti	2	62.74354	1	0.0	62.74354	0
+Chlamydotis macqueenii	Caloenas nicobarica	8	62.90822	3	0.0	62.90822	0
+Chlamydotis macqueenii	Chlamydotis macqueenii	1	59.592551	1	0.0	59.592551	8
+Caloenas nicobarica	Patagioenas fasciata	7	60.856467	1	0.0	60.856467	1
+Caloenas nicobarica	Patagioenas fasciata	7	26.952252	1	0.0	26.952252	0
+Patagioenas fasciata	Columba livia	6	15.65082	1	0.0	15.65082	0
+Columba livia	Streptopelia turtur	5	19.498887	2	0.0		0
+Columba livia	Columba palumbus	2	11.611465	1	0.0	11.611465	0
+Streptopelia turtur	Nesoenas mayeri	3	8.24478	1	0.0	8.24478	0
+Streptopelia turtur	Streptopelia decaocto	2	24.46783	1	0.0		0
+Tetrao urogallus	Aythya ferina	23	78.815777	3	0.0	78.815777	0
+Tetrao urogallus	Callipepla californica	8	46.777513	2	0.0	46.777513	0
+Tetrao urogallus	Gallus gallus	6	35.590132	2	0.0	35.590132	0
+Tetrao urogallus	Chrysolophus pictus	4	35.590132	1	0.0		0
+Tetrao urogallus	Meleagris gallopavo	3	20.717201	1	0.0	20.717201	0
+Tetrao urogallus	Lagopus muta	2	7.205397	1	0.0	7.205397	0
+Gallus gallus	Excalfactoria chinensis	2	30.274514	1	0.0	30.274514	0
+Callipepla californica	Oreortyx pictus	2	15.535171	1	0.0	15.535171	0
+Aythya ferina	Branta canadensis	15	30.791722	3	0.0	30.791722	0
+Aythya ferina	Bucephala clangula	9	11.447893	3	0.0	11.447893	0
+Aythya ferina	Anas platyrhynchos	6	11.447893	2	0.0		0
+Aythya ferina	Netta rufina	4	7.326425	1	0.0	7.326425	0
+Aythya ferina	Aythya fuligula	3	3.268883	1	0.0	3.268883	0
+Aythya fuligula	Aythya marila	2	2.37746	1	0.0	2.37746	0
+Anas platyrhynchos	Anas acuta	2	6.003994	1	0.0	6.003994	0
+Bucephala clangula	Clangula hyemalis	3	13.7261	1	0.0		0
+Bucephala clangula	Somateria mollissima	2	17.928687	1	0.0		0
+Branta canadensis	Cygnus olor	6	24.147202	2	0.0	24.147202	0
+Branta canadensis	Anser fabalis	4	17.988008	1	0.0	17.988008	0
+Anser fabalis	Anser anser	3	0.49295	1	0.0	0.49295	0
+Anser fabalis	Anser brachyrhynchus	2	0.68438	1	0.0		0
+Cygnus olor	Cygnus columbianus	2	12.122531	1	0.0	12.122531	0
+Apteryx mantelli	Struthio camelus	5	65.524524	1	0.0	65.524524	0
+Apteryx mantelli	Eudromia elegans	4	54.076862	1	0.0	54.076862	0
+Apteryx mantelli	Rhea pennata	3	63.792835	1	0.0		0
+Apteryx mantelli	Dromaius novaehollandiae	2	64.532882	1	0.0		0
+Alligator mississippiensis	Crocodylus niloticus	2	88.040025	1	0.0	88.040025	0
+Podocnemis expansa	Pangshura tecta	21	197.72536	1	0.0	197.72536	0
+Pangshura tecta	Sternotherus odoratus	20	98.655631	2	0.0	98.655631	0
+Pangshura tecta	Dermochelys coriacea	18	98.655631	3	0.0		0
+Pangshura tecta	Malaclemys terrapin	12	79.232401	3	0.0	79.232401	0
+Pangshura tecta	Gopherus evgoodei	3	59.43019	1	0.0	59.43019	0
+Gopherus evgoodei	Gopherus flavomarginatus	2	27.46909	1	0.0	27.46909	0
+Malaclemys terrapin	Emys orbicularis	9	43.580057	3	0.0	43.580057	0
+Malaclemys terrapin	Chrysemys picta	3	27.366185	1	0.0	27.366185	0
+Malaclemys terrapin	Graptemys geographica	2	16.94	1	0.0	16.94	0
+Emys orbicularis	Glyptemys insculpta	6	22.579329	1	0.0	22.579329	0
+Emys orbicularis	Clemmys guttata	5	25.757741	1	0.0		0
+Emys orbicularis	Actinemys marmorata	4	21.3913	2	0.0	21.3913	0
+Emys orbicularis	Emydoidea blandingii	2	10.603872	1	0.0	10.603872	0
+Actinemys marmorata	Actinemys pallida	2	10.5009	1	0.0	10.5009	0
+Dermochelys coriacea	Eretmochelys imbricata	6	56.565986	1	0.0	56.565986	0
+Eretmochelys imbricata	Chelonia mydas	5	32.019705	1	0.0	32.019705	0
+Eretmochelys imbricata	Caretta caretta	4	18.351448	1	0.0	18.351448	0
+Caretta caretta	Lepidochelys olivacea	3	14.857959	1	0.0	14.857959	0
+Lepidochelys olivacea	Lepidochelys kempii	2	4.463264	1	0.0	4.463264	0
+Sternotherus odoratus	Chelydra serpentina	2	90.650286	1	0.0	90.650286	0
+Pantherophis spiloides	Dibamus	39		0			0
+Pantherophis spiloides	Euleptes europaea	38	200.128163	1	0.0	200.128163	0
+Pantherophis spiloides	Tiliqua scincoides	37	179.914306	2	0.0	179.914306	0
+Pantherophis spiloides	Aspidoscelis tigris	35	172.864806	3	0.0	172.864806	0
+Pantherophis spiloides	Anolis sagrei	20	162.23681	3	0.0	162.23681	0
+Pantherophis spiloides	Candoia aspera	14	76.341517	2	0.0	76.341517	0
+Pantherophis spiloides	Crotalus helleri	12	56.117083	3	0.0	56.117083	0
+Pantherophis spiloides	Notechis scutatus	9	46.025636	1	0.0	46.025636	0
+Pantherophis spiloides	Erythrolamprus reginae	8	33.43	3	8.072239	33.43	0
+Pantherophis spiloides	Masticophis lateralis	4	35.055748	2	0.0		0
+Pantherophis spiloides	Pituophis catenifer	2	12.664915	1	0.0	12.664915	0
+Masticophis lateralis	Coluber constrictor	2	12.059175	1	0.0	12.059175	0
+Erythrolamprus reginae	Thamnophis sirtalis	4	41.502239	2	0.0		0
+Erythrolamprus reginae	Diadophis punctatus	2	20.5	1	0.0	20.5	0
+Thamnophis sirtalis	Natrix helvetica	2	26.563643	1	0.0	26.563643	0
+Thamnophis sirtalis	Thamnophis sirtalis	1	9.460905	1	0.0	9.460905	2
+Crotalus helleri	Vipera berus	3	39.232221	1	0.0	39.232221	0
+Vipera berus	Vipera ursinii	2	12.737366	1	0.0	12.737366	1
+Vipera berus	Vipera ursinii	2	7.436905	1	0.0	7.436905	0
+Candoia aspera	Charina bottae	2	50.569889	1	0.0	50.569889	0
+Anolis sagrei	Elgaria multicarinata	6	159.679669	1	0.0	159.679669	0
+Anolis sagrei	Gambelia wislizenii	5	109.321744	1	0.0	109.321744	0
+Anolis sagrei	Cyclura pinguis	4	109.321744	1	0.0		0
+Anolis sagrei	Phrynosoma blainvillii	3	79.946577	1	0.0	79.946577	0
+Phrynosoma blainvillii	Sceloporus occidentalis	2	52.395497	1	0.0	52.395497	0
+Aspidoscelis tigris	Darevskia unisexualis	15	153.778636	1	0.0	153.778636	0
+Darevskia unisexualis	Zootoca vivipara	14	16.85752	1	0.0	16.85752	0
+Darevskia unisexualis	Podarcis pityusensis	13	16.85752	1	0.0		0
+Podarcis pityusensis	Podarcis tiliguerta	12	14.386453	3	3.753168	14.386453	0
+Podarcis pityusensis	Podarcis vaucheri	7		0			0
+Podarcis pityusensis	Podarcis cretensis	4	11.144875	2	1.023181	11.144875	0
+Podarcis pityusensis	Podarcis gaigeae	2	11.656465	1	0.0		0
+Podarcis cretensis	Podarcis erhardii	2	10.454358	1	0.0	10.454358	0
+Podarcis vaucheri	Podarcis bocagei	3	13.012863	1	0.0	13.012863	0
+Podarcis bocagei	Podarcis liolepis	2	8.119375	1	0.0	8.119375	0
+Podarcis tiliguerta	Podarcis siculus	5	14.479542	2	0.0		0
+Podarcis tiliguerta	Podarcis melisellensis	3	14.386453	1	0.0		0
+Podarcis tiliguerta	Podarcis filfolensis	2	11.986352	1	0.0	11.986352	0
+Podarcis siculus	Podarcis muralis	2	13.123037	1	0.0	13.123037	0
+Tiliqua scincoides	Plestiodon gilberti	2	70.244681	1	0.0	70.244681	0
+Aquarana catesbeiana	Geotrypetes seraphini	15	316.954297	3	0.0	316.954297	0
+Aquarana catesbeiana	Xenopus petersii	12	195.644685	1	0.0	195.644685	0
+Aquarana catesbeiana	Pelobates fuscus	11	185.767989	3	0.0	185.767989	0
+Aquarana catesbeiana	Dendropsophus ebraccatus	7	143.139086	3	0.0	143.139086	0
+Aquarana catesbeiana	Rana temporaria	3	23.861124	1	0.0	23.861124	0
+Aquarana catesbeiana	Lithobates clamitans	2		0			0
+Dendropsophus ebraccatus	Eleutherodactylus coqui	4	73.706005	1	0.0	73.706005	0
+Dendropsophus ebraccatus	Bufo bufo	3	73.706005	1	0.0		0
+Bufo bufo	Leptodactylus fuscus	2	62.508272	1	0.0	62.508272	0
+Pelobates fuscus	Spea hammondii	4	120.010183	2	16.786365	120.010183	0
+Pelobates fuscus	Pelodytes ibericus	2	128.403365	1	0.0		0
+Spea hammondii	Spea bombifrons	2	8.658312	1	0.0	8.658312	0
+Geotrypetes seraphini	Rhinatrema bivittatum	3	188.10132	1	0.0	188.10132	0
+Geotrypetes seraphini	Microcaecilia unicolor	2	96.626009	1	0.0	96.626009	0
+Cyprinella venusta	Erpetoichthys calabaricus	175	391.489101	1	0.0	391.489101	0
+Cyprinella venusta	Acipenser ruthenus	174	347.072025	1	0.0	347.072025	0
+Cyprinella venusta	Lepisosteus oculatus	173	305.242511	2	0.0	305.242511	0
+Cyprinella venusta	Conger conger	171	249.558253	3	0.0	249.558253	0
+Cyprinella venusta	Scleropages formosus	170	213.546961	1	0.0	213.546961	0
+Cyprinella venusta	Thymallus thymallus	169	220.359241	3	0.0		0
+Cyprinella venusta	Alosa sapidissima	40	200.921012	3	0.0	200.921012	0
+Cyprinella venusta	Chanos chanos	33	159.733058	1	0.0	159.733058	0
+Cyprinella venusta	Neoarius graeffei	32	144.378393	3	0.0	144.378393	0
+Cyprinella venusta	Oreonectes platycephalus	24	99.288053	3	0.0	99.288053	0
+Cyprinella venusta	Danio kyathit	21	51.782665	2	0.0	51.782665	0
+Cyprinella venusta	Barbus barbus	19	51.782665	2	0.0		0
+Cyprinella venusta	Carassius gibelio	17	51.782665	1	0.0		0
+Cyprinella venusta	Pseudorasbora parva	16	26.013985	3	0.0	26.013985	0
+Cyprinella venusta	Rutilus rutilus	13	31.076423	3	0.0		0
+Cyprinella venusta	Phoxinus phoxinus	3	55.040951	1	0.0		0
+Cyprinella venusta	Rhinichthys osculus	2	8.08	1	0.0	8.08	0
+Rutilus rutilus	Gila orcuttii	10	31.076423	2	0.0		0
+Rutilus rutilus	Leuciscus idus	8	19.187215	1	0.0	19.187215	0
+Rutilus rutilus	Vimba vimba	7	28.60561	1	0.0		0
+Rutilus rutilus	Alburnus alburnus	5	31.653695	2	0.0		0
+Rutilus rutilus	Squalius cephalus	2		0			0
+Alburnus alburnus	Scardinius erythrophthalmus	3		0			0
+Alburnus alburnus	Anaecypris hispanica	2	9.465	1	0.0	9.465	0
+Vimba vimba	Abramis brama	2	28.60561	1	0.0		0
+Gila orcuttii	Siphateles bicolor	2		0			0
+Pseudorasbora parva	Gobio gobio	3	23.592612	1	0.0	23.592612	0
+Gobio gobio	Romanogobio albipinnatus	2		0			0
+Barbus barbus	Barbodes semifasciolatus	2	69.7255	1	0.0		0
+Danio kyathit	Danio aesculapii	2	19.27503	1	0.0	19.27503	0
+Oreonectes platycephalus	Moxostoma hubbsi	3	77.424943	1	0.0	77.424943	0
+Oreonectes platycephalus	Barbatula barbatula	2	36.068542	1	0.0	36.068542	0
+Neoarius graeffei	Salminus brasiliensis	8	126.530968	1	0.0	126.530968	1
+Neoarius graeffei	Salminus brasiliensis	8	115.404852	2	0.0	115.404852	0
+Neoarius graeffei	Channallabes apus	6	63.143313	2	0.0	63.143313	0
+Neoarius graeffei	Silurus aristotelis	3	63.143313	1	0.0		0
+Neoarius graeffei	Pangasianodon hypophthalmus	2	63.143313	1	0.0		0
+Channallabes apus	Clarias macrocephalus	3	12.58776	1	0.0	12.58776	0
+Channallabes apus	Clarias gariepinus	2	12.58776	1	0.0		0
+Salminus brasiliensis	Hoplias malabaricus	2	84.83199	1	0.0	84.83199	0
+Alosa sapidissima	Denticeps clupeoides	7	169.974698	1	0.0	169.974698	0
+Alosa sapidissima	Coilia mystus	6	109.609299	1	0.0	109.609299	0
+Alosa sapidissima	Clupea harengus	5	70.725847	2	7.892761	70.725847	0
+Alosa sapidissima	Sardinops sagax	3	66.779467	1	0.0	66.779467	0
+Sardinops sagax	Sardina pilchardus	2	27.245474	1	0.0	27.245474	0
+Clupea harengus	Sprattus sprattus	2	13.719337	1	0.0	13.719337	0
+Thymallus thymallus	Gouania willdenowi	129	200.366949	3	0.0	200.366949	0
+Thymallus thymallus	Borostomias antarcticus	7	123.52043	2	0.0	123.52043	0
+Thymallus thymallus	Nansenia antarctica	5	146.494804	2	1.716349		0
+Thymallus thymallus	Coregonus lavaretus	3	43.193291	1	0.0	43.193291	0
+Thymallus thymallus	Oncorhynchus clarkii	2	51.915647	1	0.0		0
+Nansenia antarctica	Argentina silus	2	43.945547	1	0.0	43.945547	0
+Borostomias antarcticus	Osmerus eperlanus	2	118.881614	1	0.0	118.881614	0
+Gouania willdenowi	Notolepis coatsorum	122	158.324803	1	0.0	158.324803	0
+Gouania willdenowi	Gymnoscopelus braueri	121	147.103456	3	0.0	147.103456	0
+Gouania willdenowi	Gadus macrocephalus	114	146.464575	3	0.0	146.464575	0
+Gouania willdenowi	Lampris incognitus	107	124.443685	1	0.0	124.443685	0
+Gouania willdenowi	Diretmus argenteus	106	130.013975	1	0.0		0
+Gouania willdenowi	Myripristis murdjan	105	130.013975	2	0.0		0
+Gouania willdenowi	Thalassophryne amazonica	103	115.570865	1	0.0	115.570865	0
+Gouania willdenowi	Eucyclogobius newberryi	102	107.674604	3	0.0	107.674604	0
+Gouania willdenowi	Syngnathus typhle	99	102.481111	3	0.0	102.481111	0
+Gouania willdenowi	Takifugu rubripes	90	106.783255	3	0.0		0
+Gouania willdenowi	Scomber japonicus	39	102.481111	3	0.0		0
+Gouania willdenowi	Platichthys flesus	35	109.19694	3	0.0		0
+Gouania willdenowi	Aulonocara stuartgranti	19	91.843495	3	0.0	91.843495	0
+Gouania willdenowi	Chelon labrosus	7	88.469351	2	1.48992	88.469351	0
+Gouania willdenowi	Lipophrys pholis	5	71.501754	1	0.0	71.501754	0
+Lipophrys pholis	Cristiceps australis	4	56.77734	1	0.0	56.77734	0
+Lipophrys pholis	Salarias fasciatus	3	46.37024	1	0.0	46.37024	0
+Lipophrys pholis	Blennius ocellaris	2	43.366047	1	0.0	43.366047	0
+Chelon labrosus	Parambassis ranga	2	89.214311	1	0.0		0
+Aulonocara stuartgranti	Poecilia formosa	12	92.205976	3	0.0		0
+Aulonocara stuartgranti	Archocentrus centrarchus	5	61.534578	1	0.0	61.534578	0
+Aulonocara stuartgranti	Diplotaxodon limnothrissa	4	1.543073	1	0.0	1.543073	0
+Diplotaxodon limnothrissa	Astatotilapia calliptera	3	1.543073	1	0.0		0
+Diplotaxodon limnothrissa	Rhamphochromis	2	2.780215	1	0.0		0
+Poecilia formosa	Neostethus bicornis	7	74.229747	3	8.796042	74.229747	0
+Poecilia formosa	Cololabis saira	2	83.025789	1	0.0		0
+Cololabis saira	Cololabis saira	1	29.976164	1	0.0	29.976164	5
+Neostethus bicornis	Menidia menidia	5	74.741445	3	0.0		0
+Neostethus bicornis	Telmatherina bonti	2	40.387013	1	0.0	40.387013	1
+Neostethus bicornis	Telmatherina bonti	2	35.00287	1	0.0	35.00287	0
+Menidia menidia	Odontesthes bonariensis	3	53.75626	1	0.0	53.75626	0
+Odontesthes bonariensis	Leuresthes tenuis	2	24.368675	1	0.0	24.368675	0
+Platichthys flesus	Betta splendens	16	95.475903	3	0.0	95.475903	0
+Platichthys flesus	Echeneis naucrates	13	80.63401	1	0.0	80.63401	0
+Platichthys flesus	Trachurus trachurus	12	73.21682	2	14.83438	73.21682	0
+Platichthys flesus	Solea solea	10	55.408801	3	0.0	55.408801	0
+Platichthys flesus	Scophthalmus maximus	7	52.972656	1	0.0	52.972656	0
+Platichthys flesus	Paralichthys californicus	6	33.943948	2	0.0	33.943948	0
+Platichthys flesus	Microstomus kitt	4	14.67379	1	0.0	14.67379	1
+Platichthys flesus	Microstomus kitt	4	14.67379	1	0.0		0
+Platichthys flesus	Limanda limanda	3	8.471912	1	0.0	8.471912	0
+Platichthys flesus	Pleuronectes platessa	2	5.518856	1	0.0	5.518856	0
+Paralichthys californicus	Paralichthys olivaceus	2	13.991763	1	0.0	13.991763	0
+Solea solea	Symphurus diomedeanus	3	42.754111	1	0.0	42.754111	0
+Solea solea	Microchirus variegatus	2	14.9274	1	0.0	14.9274	0
+Trachurus trachurus	Toxotes jaculatrix	2	80.63401	1	0.0		0
+Betta splendens	Mastacembelus armatus	3	80.579585	1	0.0	80.579585	0
+Betta splendens	Anabas testudineus	2	61.903721	1	0.0	61.903721	0
+Scomber japonicus	Arripis georgiana	4	38.19973	1	0.0	38.19973	0
+Scomber japonicus	Scomber scombrus	3	10.171612	1	0.0	10.171612	0
+Scomber japonicus	Scomber colias	2	1.89248	1	0.0	1.89248	0
+Takifugu rubripes	Liparis gibbus	51	119.567902	3	0.0		0
+Takifugu rubripes	Symphodus melops	17	126.546462	3	0.0		0
+Takifugu rubripes	Caesio teres	10	88.612389	3	0.0	88.612389	0
+Takifugu rubripes	Pagrus pagrus	6	87.161146	3	0.0	87.161146	0
+Takifugu rubripes	Scatophagus argus	3	81.89952	1	0.0	81.89952	0
+Takifugu rubripes	Lophius americanus	2	83.221733	1	0.0		0
+Lophius americanus	Lophius americanus	1	73.37831	1	0.0	73.37831	10
+Pagrus pagrus	Lethrinus nebulosus	3	59.950527	1	0.0	59.950527	0
+Pagrus pagrus	Sparus aurata	2	24.85185	1	0.0	24.85185	0
+Caesio teres	Chaetodon trifascialis	4	74.45905	2	0.0	74.45905	0
+Caesio teres	Pristipomoides typus	3	49.30004	1	0.0	49.30004	0
+Caesio teres	Symphorus nematophorus	2	43.954713	1	0.0	43.954713	0
+Chaetodon trifascialis	Chaetodon trifascialis	1	32.021572	1	0.0	32.021572	9
+Symphodus melops	Hyperoplus immaculatus	7	88.68624	2	0.0	88.68624	0
+Symphodus melops	Semicossyphus pulcher	5	68.501786	1	0.0	68.501786	0
+Symphodus melops	Labrus bergylta	4	23.843363	2	0.0	23.843363	0
+Symphodus melops	Tautogolabrus adspersus	2	18.309807	1	0.0	18.309807	0
+Labrus bergylta	Labrus mixtus	2	12.883626	1	0.0	12.883626	0
+Hyperoplus immaculatus	Ammodytes marinus	2		0			0
+Liparis gibbus	Enoplosus armatus	34	119.567902	2	0.0		0
+Liparis gibbus	Cephalopholis sonnerati	32	71.498272	3	0.0	71.498272	0
+Liparis gibbus	Gymnocephalus cernua	29	75.634135	3	0.0		0
+Liparis gibbus	Sebastes paucispinis	25	96.822719	3	0.0		0
+Liparis gibbus	Eutrigla gurnardus	16	69.055644	1	0.0	69.055644	0
+Liparis gibbus	Cryptacanthodes maculatus	15	47.402843	3	0.0	47.402843	0
+Liparis gibbus	Gasterosteus aculeatus	9	48.887793	3	0.0		0
+Liparis gibbus	Clinocottus analis	6	32.931478	3	0.0	32.931478	0
+Liparis gibbus	Cyclopterus lumpus	3	22.112961	1	0.0	22.112961	0
+Cyclopterus lumpus	Eumicrotremus spinosus	2	9.348543	1	0.0	9.348543	0
+Clinocottus analis	Cottus gobio	3	30.0457	1	0.0	30.0457	0
+Clinocottus analis	Taurulus bubalis	2		0			0
+Gasterosteus aculeatus	Spinachia spinachia	3	22.733512	1	0.0	22.733512	0
+Gasterosteus aculeatus	Pungitius pungitius	2	22.733512	1	0.0		0
+Cryptacanthodes maculatus	Cebidichthys violaceus	6	15.749464	1	0.0	15.749464	0
+Cryptacanthodes maculatus	Pholis gunnellus	5	7.72006	1	0.0	7.72006	0
+Cryptacanthodes maculatus	Melanostigma gelatinosum	4	11.734762	2	8.029404		0
+Cryptacanthodes maculatus	Leptoclinus maculatus	2	15.749464	1	0.0		0
+Melanostigma gelatinosum	Lycodopsis pacificus	2	8.53414	1	0.0		0
+Sebastes paucispinis	Trematomus bernacchii	9	61.202921	3	0.0	61.202921	0
+Sebastes paucispinis	Pontinus rathbuni	4	36.42373	1	0.0	36.42373	0
+Sebastes paucispinis	Sebastes fasciatus	3	3.3814	1	0.0	3.3814	0
+Sebastes paucispinis	Sebastes entomelas	2	4.56256	1	0.0		0
+Trematomus bernacchii	Cottoperca gobio	5	68.247124	1	0.0		0
+Trematomus bernacchii	Harpagifer antarcticus	4	18.019774	1	0.0	18.019774	0
+Harpagifer antarcticus	Notothenia rossii	3	18.019774	1	0.0		0
+Harpagifer antarcticus	Gymnodraco acuticeps	2	13.49583	1	0.0	13.49583	0
+Gymnocephalus cernua	Echiichthys vipera	4	71.564659	1	0.0		0
+Gymnocephalus cernua	Sander lucioperca	3		0			0
+Sander lucioperca	Zingel zingel	2	20.412782	1	0.0	20.412782	0
+Cephalopholis sonnerati	Epinephelus malabaricus	3	28.176021	1	0.0	28.176021	0
+Epinephelus malabaricus	Epinephelus rankini	2		0			0
+Enoplosus armatus	Pempheris klunzingeri	2	76.97706	1	0.0	76.97706	0
+Syngnathus typhle	Thunnus thynnus	9	93.765262	3	0.0	93.765262	0
+Syngnathus typhle	Aulostomus maculatus	6	70.696961	1	0.0	70.696961	0
+Syngnathus typhle	Synchiropus picturatus	5	68.830087	2	0.0	68.830087	0
+Syngnathus typhle	Syngnathus acus	2	12.337887	1	0.0	12.337887	0
+Synchiropus picturatus	Foetorepus agassizii	3	1.084855	1	0.0	1.084855	0
+Synchiropus picturatus	Neosynchiropus ocellatus	2	36.20108	1	0.0		0
+Thunnus thynnus	Thunnus maccoyii	3	1.240717	1	0.0	1.240717	0
+Thunnus maccoyii	Thunnus albacares	2	1.240717	1	0.0		0
+Eucyclogobius newberryi	Sphaeramia orbicularis	3	95.570566	1	0.0	95.570566	0
+Eucyclogobius newberryi	Gobius niger	2	36.652568	1	0.0	36.652568	0
+Myripristis murdjan	Centroberyx gerrardi	2	135.130904	1	0.0		0
+Gadus macrocephalus	Polymixia lowei	7	131.220914	2	26.730732	131.220914	0
+Gadus macrocephalus	Zeus faber	5	108.774467	1	0.0	108.774467	0
+Gadus macrocephalus	Brosme brosme	4	28.02244	1	0.0	28.02244	0
+Gadus macrocephalus	Pollachius pollachius	3	14.848953	1	0.0	14.848953	0
+Gadus macrocephalus	Gadus morhua	2	4.15411	1	0.0	4.15411	0
+Polymixia lowei	Amblyopsis spelaea	2	144.58628	1	0.0		0
+Gymnoscopelus braueri	Nannobrachium achirus	7	33.88181	1	0.0	33.88181	0
+Gymnoscopelus braueri	Electrona antarctica	6	44.630788	3	0.0		0
+Gymnoscopelus braueri	Notoscopelus elongatus	3	31.869403	1	0.0	31.869403	0
+Gymnoscopelus braueri	Gymnoscopelus microlampas	2		0			0
+Electrona antarctica	Protomyctophum parallelum	3	14.339945	1	0.0	14.339945	0
+Protomyctophum parallelum	Protomyctophum bolini	2	12.62497	1	0.0	12.62497	0
+Conger conger	Conger conger	1	177.753234	1	0.0	177.753234	11
+Conger conger	Conger conger	1	121.978424	1	0.0	121.978424	7
+Lepisosteus oculatus	Amia calva	2	294.523879	1	0.0	294.523879	0
+Hypanus sabinus	Hydrolagus colliei	16	404.394535	1	0.0	404.394535	0
+Hypanus sabinus	Heterodontus francisci	15	273.307489	3	0.0	273.307489	0
+Hypanus sabinus	Amblyraja radiata	6	196.5449	3	0.0	196.5449	0
+Hypanus sabinus	Narcine bancroftii	3	222.385	1	0.0		0
+Hypanus sabinus	Mobula birostris	2	193.270073	1	0.0	193.270073	5
+Hypanus sabinus	Mobula birostris	2	75.27	1	0.0	75.27	0
+Amblyraja radiata	Raja brachyura	3		0			0
+Amblyraja radiata	Malacoraja senta	2		0			0
+Heterodontus francisci	Heptranchias perlo	9	258.424165	1	0.0	258.424165	0
+Heterodontus francisci	Mustelus asterias	8	279.691831	1	0.0		0
+Mustelus asterias	Cetorhinus maximus	7	210.696095	2	0.0	210.696095	0
+Mustelus asterias	Stegostoma tigrinum	5	255.108588	2	0.0		0
+Mustelus asterias	Scyliorhinus canicula	2	139.3745	1	0.0	139.3745	0
+Stegostoma tigrinum	Chiloscyllium plagiosum	3	126.261765	1	0.0	126.261765	0
+Chiloscyllium plagiosum	Hemiscyllium ocellatum	2	74.25247	1	0.0	74.25247	0
+Cetorhinus maximus	Carcharodon carcharias	2	102.37462	1	0.0	102.37462	0
+Lampetra fluviatilis	Myxine glutinosa	2	454.928026	1	0.0	454.928026	0
+Lampetra fluviatilis	Lampetra fluviatilis	1	16.0	1	0.0	16.0	2

@@ -1,0 +1,11 @@
+results/
+data/counts_full/
+data/counts_sub/
+data/raw*/
+data/tree/_check*
+__pycache__/
+*.pyc
+.DS_Store
+data/reference/COSMIC_*
+data/hprc/rt_bin_counts.npz
+results_grafen/

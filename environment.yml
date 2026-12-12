@@ -1,0 +1,12 @@
+name: vms
+channels: [conda-forge]
+dependencies:
+  - python>=3.8
+  - numpy
+  - scipy>=1.7
+  - pandas
+  - matplotlib
+  - biopython
+  - pyarrow
+  - openpyxl
+  - pillow

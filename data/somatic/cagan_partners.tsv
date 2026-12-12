@@ -1,0 +1,16 @@
+soma	partner_species	shared_rank	source	key
+cat	Puma concolor	subfamily	panel	SAMN30567381
+colobus	Chlorocebus sabaeus	family	panel	SAMN43048320
+cow	Bos taurus	species	extra	BosTauNR
+dog	Canis lupus	species	panel	SAMN46796784
+ferret	Neogale vison	family	panel	SAMEA112468126
+harbor_porpoise	Phocoena phocoena	species	panel	SAMEA111380536
+horse	Equus caballus	species	panel	SAMN39296386
+human	Homo sapiens	species	panel	SAMN17861653
+lion	Panthera leo	species	panel	SAMN40727535
+mouse	Mus musculus	species	extra	Mouse_B6NJ_vs_DBA2J
+naked_mole_rat	Erethizon dorsatum	infraorder	panel	SAMN32359106
+rabbit	Lepus timidus	family	panel	SAMN41430840
+rat	Arvicanthis niloticus	subfamily	panel	SAMN12611849
+ring_tailed_lemur	Lemur catta	species	panel	SAMN12621102
+tiger	Panthera onca	genus	panel	SAMN44524170
